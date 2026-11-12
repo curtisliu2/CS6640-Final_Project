@@ -1,0 +1,29 @@
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local environments and credentials
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Generated project data and experiment outputs
+/playability_project/data/
+/playability_project/outputs/
+/playability_project/checkpoints/
+/playability_project/runs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Local editor/OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

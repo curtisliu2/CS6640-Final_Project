@@ -1,0 +1,202 @@
+[
+  {
+    "id": "p001",
+    "prompt": "full floor. a few coins. one coin line."
+  },
+  {
+    "id": "p002",
+    "prompt": "full floor. several enemies. several loose blocks."
+  },
+  {
+    "id": "p003",
+    "prompt": "full floor."
+  },
+  {
+    "id": "p004",
+    "prompt": "full floor. one loose block."
+  },
+  {
+    "id": "p005",
+    "prompt": "full floor. one enemy. a few loose blocks."
+  },
+  {
+    "id": "p006",
+    "prompt": "full floor. one enemy."
+  },
+  {
+    "id": "p007",
+    "prompt": "full floor. two enemies. two loose blocks."
+  },
+  {
+    "id": "p008",
+    "prompt": "full floor. a few enemies. two coins. one coin line. two loose blocks."
+  },
+  {
+    "id": "p009",
+    "prompt": "full floor. a few enemies. two loose blocks."
+  },
+  {
+    "id": "p010",
+    "prompt": "full floor. one enemy. two loose blocks."
+  },
+  {
+    "id": "p011",
+    "prompt": "full floor. one question block. one platform. two pipes."
+  },
+  {
+    "id": "p012",
+    "prompt": "full floor. two enemies. one question block. one irregular block cluster."
+  },
+  {
+    "id": "p013",
+    "prompt": "full floor. a few enemies. one pipe. one loose block."
+  },
+  {
+    "id": "p014",
+    "prompt": "full floor. one enemy. one cannon. one pipe. two loose blocks."
+  },
+  {
+    "id": "p015",
+    "prompt": "full floor. full ceiling. one coin. one platform. one pipe. two rectangular block clusters."
+  },
+  {
+    "id": "p016",
+    "prompt": "full floor. several enemies. a few platforms. one rectangular block cluster. two loose blocks."
+  },
+  {
+    "id": "p017",
+    "prompt": "full floor. full ceiling. a few enemies. two pipes."
+  },
+  {
+    "id": "p018",
+    "prompt": "full floor. one enemy. a few question blocks. two cannons. one platform. one loose block."
+  },
+  {
+    "id": "p019",
+    "prompt": "full floor. one rectangular block cluster. one loose block."
+  },
+  {
+    "id": "p020",
+    "prompt": "full floor. two enemies. one ascending staircase. one pipe. one tower. two loose blocks."
+  },
+  {
+    "id": "p021",
+    "prompt": "floor with one gap. ceiling with one gap. a few enemies. a few pipes."
+  },
+  {
+    "id": "p022",
+    "prompt": "floor with one gap. a few enemies. two coins. one coin line. two loose blocks."
+  },
+  {
+    "id": "p023",
+    "prompt": "floor with one gap. several coins. one coin line. one platform. one loose block."
+  },
+  {
+    "id": "p024",
+    "prompt": "floor with one gap. two enemies. a few pipes. one loose block."
+  },
+  {
+    "id": "p025",
+    "prompt": "floor with one gap. two enemies. a few question blocks. one ascending staircase. one upside down pipe. one pipe. one rectangular block cluster."
+  },
+  {
+    "id": "p026",
+    "prompt": "floor with one gap. several question blocks. two platforms. one pipe."
+  },
+  {
+    "id": "p027",
+    "prompt": "floor with one gap. two platforms."
+  },
+  {
+    "id": "p028",
+    "prompt": "floor with one gap. ceiling with one gap. two enemies. one platform. two pipes."
+  },
+  {
+    "id": "p029",
+    "prompt": "floor with one gap. two enemies. one platform. one pipe. one tower. one loose block."
+  },
+  {
+    "id": "p030",
+    "prompt": "floor with one gap. a few enemies. two question blocks. two platforms. one tower. two loose blocks."
+  },
+  {
+    "id": "p031",
+    "prompt": "floor with two gaps. one platform. one ascending staircase. one loose block."
+  },
+  {
+    "id": "p032",
+    "prompt": "floor with a few gaps. one enemy. a few platforms. one ascending staircase. one pipe."
+  },
+  {
+    "id": "p033",
+    "prompt": "floor with two gaps. ceiling with one gap. one enemy. two platforms. one ascending staircase. one rectangular block cluster."
+  },
+  {
+    "id": "p034",
+    "prompt": "floor with two gaps. a few enemies. one platform. two towers."
+  },
+  {
+    "id": "p035",
+    "prompt": "floor with two gaps. ceiling with one gap. one enemy. several coins. one coin line. one pipe. one rectangular block cluster. one loose block."
+  },
+  {
+    "id": "p036",
+    "prompt": "floor with two gaps. one enemy. one irregular block cluster. one tower. two loose blocks."
+  },
+  {
+    "id": "p037",
+    "prompt": "floor with two gaps. one enemy. two pipes. a few loose blocks."
+  },
+  {
+    "id": "p038",
+    "prompt": "floor with two gaps. a few enemies. one platform. two upside down pipes. one rectangular block cluster. two loose blocks."
+  },
+  {
+    "id": "p039",
+    "prompt": "floor with two gaps. two enemies. one platform. two upside down pipes. two rectangular block clusters."
+  },
+  {
+    "id": "p040",
+    "prompt": "floor with two gaps. two enemies. one pipe. two loose blocks."
+  },
+  {
+    "id": "p041",
+    "prompt": "giant gap with a few chunks of floor. one enemy. two coins. one coin line. one platform. two towers. two loose blocks."
+  },
+  {
+    "id": "p042",
+    "prompt": "giant gap with one chunk of floor. ceiling with one gap. two platforms. one ascending staircase. one rectangular block cluster."
+  },
+  {
+    "id": "p043",
+    "prompt": "giant gap with a few chunks of floor. two enemies. one platform. one upside down pipe. one pipe. one rectangular block cluster. a few loose blocks."
+  },
+  {
+    "id": "p044",
+    "prompt": "giant gap with one chunk of floor. one enemy. one coin. two platforms. a few loose blocks."
+  },
+  {
+    "id": "p045",
+    "prompt": "giant gap with one chunk of floor. one enemy. one cannon. one platform. one ascending staircase. one irregular block cluster. one loose block."
+  },
+  {
+    "id": "p046",
+    "prompt": "giant gap with two chunks of floor. one enemy. one coin. one platform. one pipe. two loose blocks."
+  },
+  {
+    "id": "p047",
+    "prompt": "giant gap with two chunks of floor. a few platforms. one rectangular block cluster. two loose blocks."
+  },
+  {
+    "id": "p048",
+    "prompt": "giant gap with one chunk of floor. two coins. one coin line. two platforms. one loose block."
+  },
+  {
+    "id": "p049",
+    "prompt": "giant gap with two chunks of floor. one enemy. a few coins. one coin line. one platform. one loose block."
+  },
+  {
+    "id": "p050",
+    "prompt": "giant gap with one chunk of floor. one enemy. several coins. one coin line. two platforms. one pipe."
+  }
+]
