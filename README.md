@@ -1,7 +1,27 @@
 # Neural Prediction of Playability in Text-to-Level Mario Levels
 
 CS 6640 semester project. Use pretrained MarioDiffusion to generate Mario scenes,
-label them with its A* agent, and train separate playability predictors later.
+label them with its A* agent, and train separate playability predictors.
+
+The V3 expansion finished 10,000 scenes. Its dataset evaluation and screened
+training-growth counts are in `playability_project/EXPANSION_EVALUATION.md`.
+The original raw data and fixed held-out splits are preserved. Expanded-data
+MLP training is complete; see `playability_project/MLP_DATA_COMPARISON.md` for
+the controlled comparison and remaining false-alarm limitations.
+
+The tile MLP baseline is now trained on cleaned, fixed prompt/layout-disjoint
+splits. Open `playability_project/train_mlp.ipynb` or read
+`playability_project/MLP_BASELINE.md` for results and reproduction instructions.
+The raw dataset remains unchanged. The CNN and prompt model are also trained.
+See `playability_project/PROMPT_BASELINE.md` and `train_prompt.ipynb` for the
+text-only probability predictor: it improves log loss over a constant, but
+predicts every test scene playable at threshold 0.5. See
+`playability_project/CNN_BASELINE.md` and `train_cnn.ipynb` for
+the spatial-model comparison (83.41% test balanced accuracy, 0.6232 unplayable F1).
+An additional controlled validation-only MLP tuning study is documented in
+`playability_project/MLP_TUNING.md`. It improves unplayable recall and balanced
+accuracy, with lower overall accuracy and more false alarms; both models are
+retained for comparison.
 
 The main prompt set is prepared in `playability_project/prompts/main_prompts.json`:
 500 distinct descriptions, 80% floor-unspecified and 20% floor-defined, excluding
@@ -20,8 +40,11 @@ Final Project/
 ├── playability_project/
 │   ├── test_pipeline.py        # Working single-scene generation + A* test
 │   ├── build_dataset.py        # Resumable 500-scene pilot dataset builder
-│   ├── train_mlp.ipynb         # Markdown-only placeholder
-│   ├── train_cnn.ipynb         # Markdown-only placeholder
+│   ├── prepare_dataset.py     # Quarantine conflicts and create fixed splits
+│   ├── train_mlp.py           # Tile MLP training and evaluation
+│   ├── train_mlp.ipynb        # Executed baseline walkthrough and results
+│   ├── train_cnn.py           # Spatial tile CNN using the shared trainer
+│   ├── train_cnn.ipynb        # Executed CNN walkthrough and comparison
 │   ├── example.json           # Preserved CPU smoke-test result
 │   └── README.md              # Pipeline details and evaluator caveats
 ├── README.md
@@ -31,7 +54,7 @@ Final Project/
 The workspace directory remains named `Final Project`. Open this outer folder in
 your IDE and run commands here. Keep all new code and generated outputs under
 `playability_project/`; treat `MarioDiffusion Clone/` as an upstream dependency.
-The MLP and CNN are not implemented yet. The pilot dataset builder is ready:
+The tile MLP and CNN are implemented. The pilot dataset builder is ready:
 
 ```powershell
 python playability_project/build_dataset.py --device cuda --output playability_project/data/pilot_floor_unspecified.jsonl
@@ -96,6 +119,6 @@ the upstream files are ordinary files in this project repository.
 The outer `Final Project` directory is initialized as a Git repository on `main`.
 Its `origin` remote is `https://github.com/curtisliu2/CS6640-Final_Project.git`.
 Both the project code and vendored clone belong to this repository; there is no
-nested MarioDiffusion Git repository. No initial commit or push has been made.
+nested MarioDiffusion Git repository. Manage commits from this outer directory.
 Generated datasets, model weights, environments, and notebook execution caches
 are excluded by `.gitignore`.

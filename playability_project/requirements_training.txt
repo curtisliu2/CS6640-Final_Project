@@ -1,0 +1,7 @@
+# Install a compatible PyTorch build first (tested: torch 2.7.1+cu128).
+# Shared numeric packages for tile and prompt training.
+# The frozen prompt encoder also uses the existing MarioDiffusion dependencies:
+# transformers, huggingface-hub, and safetensors (already in the upstream setup).
+numpy==1.26.4
+scikit-learn==1.7.2
+matplotlib==3.10.0

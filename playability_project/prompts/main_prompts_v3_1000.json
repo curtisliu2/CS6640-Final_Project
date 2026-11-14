@@ -1,0 +1,4002 @@
+[
+  {
+    "id": "m001",
+    "prompt": "a few enemies. one cannon. one pipe."
+  },
+  {
+    "id": "m002",
+    "prompt": "one enemy. one platform. one pipe."
+  },
+  {
+    "id": "m003",
+    "prompt": "a few coins. one coin line. one platform. two loose blocks."
+  },
+  {
+    "id": "m004",
+    "prompt": "one enemy. one cannon. one ascending staircase. one irregular block cluster. two loose blocks."
+  },
+  {
+    "id": "m005",
+    "prompt": "a few question blocks. two platforms."
+  },
+  {
+    "id": "m006",
+    "prompt": "one enemy. one question block. one platform. one pipe. two loose blocks."
+  },
+  {
+    "id": "m007",
+    "prompt": "one enemy. one question block. a few coins. one coin line. one tower."
+  },
+  {
+    "id": "m008",
+    "prompt": "one enemy. one platform. a few loose blocks."
+  },
+  {
+    "id": "m009",
+    "prompt": "several enemies. a few pipes. two loose blocks."
+  },
+  {
+    "id": "m010",
+    "prompt": "two enemies. a few question blocks. one ascending staircase. one upside down pipe. two pipes. one rectangular block cluster. one loose block."
+  },
+  {
+    "id": "m011",
+    "prompt": "full floor. one enemy. one ascending staircase. one pipe. one tower. one loose block."
+  },
+  {
+    "id": "m012",
+    "prompt": "floor with a few gaps. a few enemies. a few platforms. a few upside down pipes. one rectangular block cluster. several loose blocks."
+  },
+  {
+    "id": "m013",
+    "prompt": "two cannons. two platforms. one pipe. one loose block."
+  },
+  {
+    "id": "m014",
+    "prompt": "full ceiling. a few enemies. several coins. one coin line. one platform. two rectangular block clusters. two irregular block clusters."
+  },
+  {
+    "id": "m015",
+    "prompt": "full ceiling. one rectangular block cluster."
+  },
+  {
+    "id": "m016",
+    "prompt": "full ceiling. two enemies. several coins. one coin line. one platform. two rectangular block clusters."
+  },
+  {
+    "id": "m017",
+    "prompt": "one enemy. one cannon. one pipe."
+  },
+  {
+    "id": "m018",
+    "prompt": "full floor. two enemies. two question blocks. one pipe. one loose block."
+  },
+  {
+    "id": "m019",
+    "prompt": "floor with one gap. one enemy. a few coins. one coin line. two platforms."
+  },
+  {
+    "id": "m020",
+    "prompt": "two enemies. two coins. one coin line."
+  },
+  {
+    "id": "m021",
+    "prompt": "one enemy. one platform. one upside down pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m022",
+    "prompt": "a few enemies. one question block. a few coins. two coin lines. one platform. one upside down pipe. one pipe."
+  },
+  {
+    "id": "m023",
+    "prompt": "one enemy. one question block. one platform. one ascending staircase."
+  },
+  {
+    "id": "m024",
+    "prompt": "one enemy. one pipe. one tower. a few loose blocks."
+  },
+  {
+    "id": "m025",
+    "prompt": "one enemy. several question blocks. a few platforms. one pipe. one rectangular block cluster. two loose blocks."
+  },
+  {
+    "id": "m026",
+    "prompt": "one enemy. a few coins. a few platforms."
+  },
+  {
+    "id": "m027",
+    "prompt": "one coin. several platforms."
+  },
+  {
+    "id": "m028",
+    "prompt": "one enemy. one question block. two platforms."
+  },
+  {
+    "id": "m029",
+    "prompt": "two enemies. a few coins. one coin line. two platforms. one loose block."
+  },
+  {
+    "id": "m030",
+    "prompt": "full ceiling. a few enemies. several question blocks. a few platforms. two rectangular block clusters."
+  },
+  {
+    "id": "m031",
+    "prompt": "full ceiling. two enemies. a few coins. one coin line. one rectangular block cluster. two irregular block clusters. a few loose blocks."
+  },
+  {
+    "id": "m032",
+    "prompt": "giant gap with a few chunks of floor. full ceiling. two enemies. a few pipes. two rectangular block clusters."
+  },
+  {
+    "id": "m033",
+    "prompt": "two enemies. a few coins. one coin line. a few platforms. two pipes. one rectangular block cluster. two loose blocks."
+  },
+  {
+    "id": "m034",
+    "prompt": "two enemies. one question block. several coins. two coin lines. several platforms."
+  },
+  {
+    "id": "m035",
+    "prompt": "a few enemies. one question block. one upside down pipe. one rectangular block cluster. one tower."
+  },
+  {
+    "id": "m036",
+    "prompt": "a few enemies. a few question blocks. one cannon. one platform."
+  },
+  {
+    "id": "m037",
+    "prompt": "one enemy. several question blocks. two coins. one coin line. two platforms."
+  },
+  {
+    "id": "m038",
+    "prompt": "full ceiling. a few coins. one coin line. one platform. two rectangular block clusters. one tower."
+  },
+  {
+    "id": "m039",
+    "prompt": "a few coins. a few platforms."
+  },
+  {
+    "id": "m040",
+    "prompt": "one enemy. a few question blocks. a few coins. one coin line. one platform. one pipe."
+  },
+  {
+    "id": "m041",
+    "prompt": "a few enemies. two pipes. one loose block."
+  },
+  {
+    "id": "m042",
+    "prompt": "two enemies. two cannons. one upside down pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m043",
+    "prompt": "one enemy. a few coins. one coin line. one platform."
+  },
+  {
+    "id": "m044",
+    "prompt": "a few enemies. two question blocks. two coins. two platforms. one upside down pipe. one pipe."
+  },
+  {
+    "id": "m045",
+    "prompt": "a few enemies. one question block. one platform. one irregular block cluster. two loose blocks."
+  },
+  {
+    "id": "m046",
+    "prompt": "one enemy. one tower. a few loose blocks."
+  },
+  {
+    "id": "m047",
+    "prompt": "giant gap with a few chunks of floor. two enemies. one platform. two pipes."
+  },
+  {
+    "id": "m048",
+    "prompt": "two enemies. a few loose blocks."
+  },
+  {
+    "id": "m049",
+    "prompt": "a few coins. one coin line. two platforms."
+  },
+  {
+    "id": "m050",
+    "prompt": "one enemy. one ascending staircase. one irregular block cluster. one tower."
+  },
+  {
+    "id": "m051",
+    "prompt": "one enemy. two platforms. one tower. two loose blocks."
+  },
+  {
+    "id": "m052",
+    "prompt": "a few enemies. a few platforms. a few upside down pipes. one rectangular block cluster. a few loose blocks."
+  },
+  {
+    "id": "m053",
+    "prompt": "two enemies. one platform. two pipes. one loose block."
+  },
+  {
+    "id": "m054",
+    "prompt": "two enemies. one platform. a few pipes."
+  },
+  {
+    "id": "m055",
+    "prompt": "one enemy. two question blocks. a few platforms. one pipe."
+  },
+  {
+    "id": "m056",
+    "prompt": "floor with two gaps. one cannon. two platforms."
+  },
+  {
+    "id": "m057",
+    "prompt": "ceiling with one gap. two enemies. several question blocks. a few platforms. two rectangular block clusters."
+  },
+  {
+    "id": "m058",
+    "prompt": "two enemies. a few coins. one coin line. two platforms. two towers. one loose block."
+  },
+  {
+    "id": "m059",
+    "prompt": "one coin. a few platforms. two loose blocks."
+  },
+  {
+    "id": "m060",
+    "prompt": "floor with one gap. two enemies. one question block. one cannon. one platform. one upside down pipe. one pipe. a few rectangular block clusters."
+  },
+  {
+    "id": "m061",
+    "prompt": "two enemies. a few question blocks."
+  },
+  {
+    "id": "m062",
+    "prompt": "one enemy. two coins. one coin line. two platforms."
+  },
+  {
+    "id": "m063",
+    "prompt": "two enemies. two platforms. one ascending staircase. one pipe. one tower."
+  },
+  {
+    "id": "m064",
+    "prompt": "full ceiling. two enemies. one coin. one ascending staircase. one pipe. one rectangular block cluster. one tower. one loose block."
+  },
+  {
+    "id": "m065",
+    "prompt": "full ceiling. a few enemies. several question blocks. two platforms. two rectangular block clusters."
+  },
+  {
+    "id": "m066",
+    "prompt": "two enemies. two coins. one coin line. one platform. one loose block."
+  },
+  {
+    "id": "m067",
+    "prompt": "several enemies. two platforms. two towers. one loose block."
+  },
+  {
+    "id": "m068",
+    "prompt": "ceiling with one gap. one rectangular block cluster."
+  },
+  {
+    "id": "m069",
+    "prompt": "a few enemies. a few loose blocks."
+  },
+  {
+    "id": "m070",
+    "prompt": "full floor. one enemy. one cannon. one ascending staircase. one irregular block cluster."
+  },
+  {
+    "id": "m071",
+    "prompt": "floor with one gap. two enemies. several question blocks. two cannons. one platform."
+  },
+  {
+    "id": "m072",
+    "prompt": "full ceiling. a few enemies. a few coins. one coin line. one platform. one rectangular block cluster. a few irregular block clusters."
+  },
+  {
+    "id": "m073",
+    "prompt": "two platforms. one tower."
+  },
+  {
+    "id": "m074",
+    "prompt": "one question block. two platforms."
+  },
+  {
+    "id": "m075",
+    "prompt": "two enemies. several question blocks. one platform. a few pipes. one rectangular block cluster."
+  },
+  {
+    "id": "m076",
+    "prompt": "one enemy. a few coins. one coin line. one pipe. two loose blocks."
+  },
+  {
+    "id": "m077",
+    "prompt": "a few enemies. several pipes."
+  },
+  {
+    "id": "m078",
+    "prompt": "two enemies. two question blocks. one platform. two pipes."
+  },
+  {
+    "id": "m079",
+    "prompt": "a few enemies. two platforms."
+  },
+  {
+    "id": "m080",
+    "prompt": "full ceiling. two enemies. several question blocks. one platform. one upside down pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m081",
+    "prompt": "one enemy. one question block. two coins. one coin line. a few platforms."
+  },
+  {
+    "id": "m082",
+    "prompt": "ceiling with one gap. a few enemies. two question blocks. one platform. two upside down pipes. one tower."
+  },
+  {
+    "id": "m083",
+    "prompt": "two enemies. one question block. one cannon. one platform. one upside down pipe. a few rectangular block clusters. two loose blocks."
+  },
+  {
+    "id": "m084",
+    "prompt": "a few enemies. one ascending staircase. one pipe. two loose blocks."
+  },
+  {
+    "id": "m085",
+    "prompt": "one enemy. a few coins. one coin line. two platforms. one pipe. one loose block."
+  },
+  {
+    "id": "m086",
+    "prompt": "two coins. one coin line. two platforms."
+  },
+  {
+    "id": "m087",
+    "prompt": "one question block. several coins. two coin lines. two platforms. one loose block."
+  },
+  {
+    "id": "m088",
+    "prompt": "two enemies. a few question blocks. two platforms. one upside down pipe. one pipe. one rectangular block cluster. one loose block."
+  },
+  {
+    "id": "m089",
+    "prompt": "several enemies. a few pipes. one rectangular block cluster. one loose block."
+  },
+  {
+    "id": "m090",
+    "prompt": "a few question blocks. two platforms. one pipe."
+  },
+  {
+    "id": "m091",
+    "prompt": "a few enemies. a few question blocks. a few pipes. one rectangular block cluster. one loose block."
+  },
+  {
+    "id": "m092",
+    "prompt": "many question blocks. two platforms."
+  },
+  {
+    "id": "m093",
+    "prompt": "a few enemies. two pipes. two loose blocks."
+  },
+  {
+    "id": "m094",
+    "prompt": "giant gap with two chunks of floor. two enemies. two platforms. two pipes. two loose blocks."
+  },
+  {
+    "id": "m095",
+    "prompt": "one question block. one platform. two ascending staircases. one loose block."
+  },
+  {
+    "id": "m096",
+    "prompt": "giant gap with two chunks of floor. a few coins. one coin line. two platforms. one loose block."
+  },
+  {
+    "id": "m097",
+    "prompt": "full floor. two cannons. one irregular block cluster. two loose blocks."
+  },
+  {
+    "id": "m098",
+    "prompt": "several enemies. a few question blocks. a few platforms. two pipes. one rectangular block cluster."
+  },
+  {
+    "id": "m099",
+    "prompt": "one enemy. one question block. one platform. one pipe."
+  },
+  {
+    "id": "m100",
+    "prompt": "two rectangular block clusters."
+  },
+  {
+    "id": "m101",
+    "prompt": "two platforms. two towers."
+  },
+  {
+    "id": "m102",
+    "prompt": "one enemy. a few question blocks. one platform. one loose block."
+  },
+  {
+    "id": "m103",
+    "prompt": "a few enemies. one cannon. one platform. one pipe. one tower. two loose blocks."
+  },
+  {
+    "id": "m104",
+    "prompt": "one question block. several cannons. one tower."
+  },
+  {
+    "id": "m105",
+    "prompt": "two enemies. one platform. one pipe. one loose block."
+  },
+  {
+    "id": "m106",
+    "prompt": "a few enemies. two question blocks. one platform. one upside down pipe. one pipe. one loose block."
+  },
+  {
+    "id": "m107",
+    "prompt": "one enemy. several coins. two coin lines. two platforms. one pipe. two loose blocks."
+  },
+  {
+    "id": "m108",
+    "prompt": "two platforms. one irregular block cluster."
+  },
+  {
+    "id": "m109",
+    "prompt": "floor with one gap. one enemy. one platform. one ascending staircase. one pipe."
+  },
+  {
+    "id": "m110",
+    "prompt": "several enemies. one loose block."
+  },
+  {
+    "id": "m111",
+    "prompt": "ceiling with one gap. one enemy. one coin. one upside down pipe. one irregular block cluster."
+  },
+  {
+    "id": "m112",
+    "prompt": "two coins. several platforms."
+  },
+  {
+    "id": "m113",
+    "prompt": "one enemy. two pipes."
+  },
+  {
+    "id": "m114",
+    "prompt": "one enemy. a few question blocks. a few coins. two coin lines. a few platforms."
+  },
+  {
+    "id": "m115",
+    "prompt": "one enemy. two question blocks. a few coins. two coin lines. a few platforms."
+  },
+  {
+    "id": "m116",
+    "prompt": "two enemies. two platforms. a few pipes."
+  },
+  {
+    "id": "m117",
+    "prompt": "one enemy. one platform. one ascending staircase. a few loose blocks."
+  },
+  {
+    "id": "m118",
+    "prompt": "one enemy. several question blocks. one coin. two platforms. one tower."
+  },
+  {
+    "id": "m119",
+    "prompt": "a few enemies. many question blocks. one platform. one loose block."
+  },
+  {
+    "id": "m120",
+    "prompt": "floor with one gap. a few enemies. one question block. one pipe."
+  },
+  {
+    "id": "m121",
+    "prompt": "a few enemies. several question blocks. a few platforms. one pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m122",
+    "prompt": "full ceiling. two platforms."
+  },
+  {
+    "id": "m123",
+    "prompt": "one enemy. one coin. one descending staircase. one pipe."
+  },
+  {
+    "id": "m124",
+    "prompt": "one enemy. two question blocks. one platform."
+  },
+  {
+    "id": "m125",
+    "prompt": "one enemy. two coins. one coin line. one platform. two loose blocks."
+  },
+  {
+    "id": "m126",
+    "prompt": "full floor. one enemy. a few coins. one coin line. one loose block."
+  },
+  {
+    "id": "m127",
+    "prompt": "two coins. one coin line."
+  },
+  {
+    "id": "m128",
+    "prompt": "one enemy. one question block. a few coins. one coin line. several platforms."
+  },
+  {
+    "id": "m129",
+    "prompt": "giant gap with a few chunks of floor. one enemy. one pipe."
+  },
+  {
+    "id": "m130",
+    "prompt": "two enemies. two coins. one coin line. two platforms. one loose block."
+  },
+  {
+    "id": "m131",
+    "prompt": "one question block. two coins. one coin line. two platforms."
+  },
+  {
+    "id": "m132",
+    "prompt": "full ceiling. one enemy. several coins. one coin line. one pipe. one tower."
+  },
+  {
+    "id": "m133",
+    "prompt": "one enemy. two platforms. one pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m134",
+    "prompt": "full floor. a few enemies. several question blocks. a few platforms."
+  },
+  {
+    "id": "m135",
+    "prompt": "one question block. one coin."
+  },
+  {
+    "id": "m136",
+    "prompt": "two enemies. several question blocks. one platform."
+  },
+  {
+    "id": "m137",
+    "prompt": "a few enemies. one coin. one pipe. a few loose blocks."
+  },
+  {
+    "id": "m138",
+    "prompt": "two enemies. two cannons. one ascending staircase. one loose block."
+  },
+  {
+    "id": "m139",
+    "prompt": "giant gap with two chunks of floor. a few enemies. several coins. one coin line. one pipe. two loose blocks."
+  },
+  {
+    "id": "m140",
+    "prompt": "ceiling with one gap. one platform."
+  },
+  {
+    "id": "m141",
+    "prompt": "ceiling with one gap. several question blocks. a few platforms. one loose block."
+  },
+  {
+    "id": "m142",
+    "prompt": "two enemies. one upside down pipe. one pipe. one rectangular block cluster. one loose block."
+  },
+  {
+    "id": "m143",
+    "prompt": "floor with two gaps. ceiling with one gap. two enemies. a few pipes."
+  },
+  {
+    "id": "m144",
+    "prompt": "ceiling with one gap. a few enemies. one question block. two upside down pipes. one tower."
+  },
+  {
+    "id": "m145",
+    "prompt": "one platform. one loose block."
+  },
+  {
+    "id": "m146",
+    "prompt": "full ceiling. a few enemies. one ascending staircase. two pipes. one rectangular block cluster. one tower."
+  },
+  {
+    "id": "m147",
+    "prompt": "two enemies. two coins."
+  },
+  {
+    "id": "m148",
+    "prompt": "one platform. two loose blocks."
+  },
+  {
+    "id": "m149",
+    "prompt": "two enemies. several question blocks. one platform. two pipes. one loose block."
+  },
+  {
+    "id": "m150",
+    "prompt": "full floor. two enemies. one platform. one upside down pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m151",
+    "prompt": "giant gap with one chunk of floor. one platform. one rectangular block cluster."
+  },
+  {
+    "id": "m152",
+    "prompt": "floor with one gap. a few question blocks. one platform. one pipe."
+  },
+  {
+    "id": "m153",
+    "prompt": "giant gap with one chunk of floor. one enemy. a few coins. two coin lines. two platforms."
+  },
+  {
+    "id": "m154",
+    "prompt": "two coins. one coin line. one platform. one ascending staircase. two towers. one loose block."
+  },
+  {
+    "id": "m155",
+    "prompt": "one enemy. one ascending staircase."
+  },
+  {
+    "id": "m156",
+    "prompt": "full floor. several enemies. one platform. a few loose blocks."
+  },
+  {
+    "id": "m157",
+    "prompt": "full floor. two enemies. one upside down pipe. a few pipes. one rectangular block cluster."
+  },
+  {
+    "id": "m158",
+    "prompt": "floor with one gap. two enemies. one question block. one platform. one loose block."
+  },
+  {
+    "id": "m159",
+    "prompt": "a few enemies. one question block. two coins. one coin line. one tower."
+  },
+  {
+    "id": "m160",
+    "prompt": "one enemy. a few coins. one coin line. several platforms."
+  },
+  {
+    "id": "m161",
+    "prompt": "one enemy. a few platforms. one tower."
+  },
+  {
+    "id": "m162",
+    "prompt": "floor with one gap. two enemies. two coins. one coin line. one platform. one pipe."
+  },
+  {
+    "id": "m163",
+    "prompt": "floor with one gap. ceiling with one gap. several question blocks. a few platforms. one rectangular block cluster. one tower."
+  },
+  {
+    "id": "m164",
+    "prompt": "two enemies. one cannon. one ascending staircase. one pipe."
+  },
+  {
+    "id": "m165",
+    "prompt": "full ceiling. a few enemies. several coins. one coin line. one platform. one ascending staircase. one pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m166",
+    "prompt": "full floor. full ceiling. one enemy. several towers. a few loose blocks."
+  },
+  {
+    "id": "m167",
+    "prompt": "one enemy. two coins. a few platforms. two loose blocks."
+  },
+  {
+    "id": "m168",
+    "prompt": "floor with two gaps. two enemies. two pipes."
+  },
+  {
+    "id": "m169",
+    "prompt": "two enemies. one question block. one cannon. two platforms. one upside down pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m170",
+    "prompt": "one enemy. two coins. one coin line. a few platforms. one loose block."
+  },
+  {
+    "id": "m171",
+    "prompt": "full floor. two enemies. one platform. one pipe. two loose blocks."
+  },
+  {
+    "id": "m172",
+    "prompt": "two enemies. two question blocks. two platforms. one ascending staircase. one descending staircase."
+  },
+  {
+    "id": "m173",
+    "prompt": "two platforms. one ascending staircase. one irregular block cluster."
+  },
+  {
+    "id": "m174",
+    "prompt": "two enemies. one cannon. one loose block."
+  },
+  {
+    "id": "m175",
+    "prompt": "several enemies. two question blocks. a few platforms. two loose blocks."
+  },
+  {
+    "id": "m176",
+    "prompt": "two enemies. one platform. two pipes. two rectangular block clusters. two loose blocks."
+  },
+  {
+    "id": "m177",
+    "prompt": "one descending staircase. one pipe. one tower. one loose block."
+  },
+  {
+    "id": "m178",
+    "prompt": "several enemies. two question blocks. a few platforms."
+  },
+  {
+    "id": "m179",
+    "prompt": "two enemies. one question block. two platforms. two loose blocks."
+  },
+  {
+    "id": "m180",
+    "prompt": "a few enemies. two ascending staircases. two pipes."
+  },
+  {
+    "id": "m181",
+    "prompt": "floor with two gaps. one ascending staircase."
+  },
+  {
+    "id": "m182",
+    "prompt": "several enemies. a few question blocks. a few platforms. one loose block."
+  },
+  {
+    "id": "m183",
+    "prompt": "many question blocks. one coin. two platforms."
+  },
+  {
+    "id": "m184",
+    "prompt": "full ceiling. two enemies. several question blocks. one platform. a few towers. a few loose blocks."
+  },
+  {
+    "id": "m185",
+    "prompt": "one enemy. two coins. one coin line. a few loose blocks."
+  },
+  {
+    "id": "m186",
+    "prompt": "full ceiling. two enemies. one ascending staircase. one tower."
+  },
+  {
+    "id": "m187",
+    "prompt": "two enemies. a few coins. one coin line. one platform. two towers. two loose blocks."
+  },
+  {
+    "id": "m188",
+    "prompt": "two enemies. a few question blocks. two pipes. one rectangular block cluster."
+  },
+  {
+    "id": "m189",
+    "prompt": "floor with two gaps. a few enemies. a few pipes."
+  },
+  {
+    "id": "m190",
+    "prompt": "two enemies. one question block. a few coins. one coin line. a few platforms."
+  },
+  {
+    "id": "m191",
+    "prompt": "one enemy. many coins. one coin line. one platform. two loose blocks."
+  },
+  {
+    "id": "m192",
+    "prompt": "floor with two gaps. a few enemies. one platform. two pipes."
+  },
+  {
+    "id": "m193",
+    "prompt": "full floor. a few enemies. several coins. one coin line. two platforms. one ascending staircase."
+  },
+  {
+    "id": "m194",
+    "prompt": "two enemies. one loose block."
+  },
+  {
+    "id": "m195",
+    "prompt": "giant gap with one chunk of floor. two enemies. a few coins. one coin line. one platform. one pipe."
+  },
+  {
+    "id": "m196",
+    "prompt": "a few enemies. one platform. one upside down pipe. one pipe. a few loose blocks."
+  },
+  {
+    "id": "m197",
+    "prompt": "full ceiling. a few enemies. two platforms. one pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m198",
+    "prompt": "two coins."
+  },
+  {
+    "id": "m199",
+    "prompt": "floor with two gaps. one question block. one platform. one ascending staircase. one loose block."
+  },
+  {
+    "id": "m200",
+    "prompt": "floor with one gap. two platforms. one ascending staircase. one pipe."
+  },
+  {
+    "id": "m201",
+    "prompt": "two enemies. a few cannons."
+  },
+  {
+    "id": "m202",
+    "prompt": "one descending staircase. two loose blocks."
+  },
+  {
+    "id": "m203",
+    "prompt": "a few enemies. a few question blocks. one platform. one irregular block cluster."
+  },
+  {
+    "id": "m204",
+    "prompt": "floor with one gap. full ceiling. one enemy. several coins. one coin line. one platform. two rectangular block clusters."
+  },
+  {
+    "id": "m205",
+    "prompt": "floor with one gap. one enemy. one platform. one tower. one loose block."
+  },
+  {
+    "id": "m206",
+    "prompt": "two enemies. a few platforms."
+  },
+  {
+    "id": "m207",
+    "prompt": "ceiling with one gap. several coins. one coin line. one pipe. one rectangular block cluster. one loose block."
+  },
+  {
+    "id": "m208",
+    "prompt": "one enemy. a few coins. one coin line. a few platforms. one pipe. one rectangular block cluster. one loose block."
+  },
+  {
+    "id": "m209",
+    "prompt": "a few enemies. one question block. one cannon. one platform. one upside down pipe. one pipe. a few rectangular block clusters."
+  },
+  {
+    "id": "m210",
+    "prompt": "one enemy. one pipe. one tower."
+  },
+  {
+    "id": "m211",
+    "prompt": "one question block. two cannons. two platforms. one ascending staircase. one tower."
+  },
+  {
+    "id": "m212",
+    "prompt": "a few enemies. two question blocks. one cannon. one platform."
+  },
+  {
+    "id": "m213",
+    "prompt": "floor with two gaps. a few enemies. two platforms. two towers."
+  },
+  {
+    "id": "m214",
+    "prompt": "two enemies. a few coins. one coin line. two platforms. two pipes. two rectangular block clusters. one loose block."
+  },
+  {
+    "id": "m215",
+    "prompt": "a few enemies. one question block. two platforms. one ascending staircase. one loose block."
+  },
+  {
+    "id": "m216",
+    "prompt": "ceiling with two gaps. one coin. one irregular block cluster."
+  },
+  {
+    "id": "m217",
+    "prompt": "two enemies. one platform. one rectangular block cluster."
+  },
+  {
+    "id": "m218",
+    "prompt": "full floor. two enemies. one pipe."
+  },
+  {
+    "id": "m219",
+    "prompt": "floor with two gaps. one irregular block cluster."
+  },
+  {
+    "id": "m220",
+    "prompt": "two enemies. one question block. several coins. two coin lines. a few platforms. one loose block."
+  },
+  {
+    "id": "m221",
+    "prompt": "floor with a few gaps. a few enemies. two towers. two loose blocks."
+  },
+  {
+    "id": "m222",
+    "prompt": "floor with a few gaps. full ceiling. two rectangular block clusters."
+  },
+  {
+    "id": "m223",
+    "prompt": "one enemy. one pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m224",
+    "prompt": "one enemy. one ascending staircase. one pipe. one loose block."
+  },
+  {
+    "id": "m225",
+    "prompt": "two enemies. a few question blocks. a few platforms."
+  },
+  {
+    "id": "m226",
+    "prompt": "ceiling with one gap. two enemies. one platform. one descending staircase. one pipe. a few loose blocks."
+  },
+  {
+    "id": "m227",
+    "prompt": "a few enemies. several pipes. one loose block."
+  },
+  {
+    "id": "m228",
+    "prompt": "one enemy. a few coins. one coin line. one pipe. one tower."
+  },
+  {
+    "id": "m229",
+    "prompt": "full ceiling. a few enemies. two question blocks. two rectangular block clusters."
+  },
+  {
+    "id": "m230",
+    "prompt": "two enemies. several question blocks. one platform. one ascending staircase. one upside down pipe. one pipe. one rectangular block cluster. one loose block."
+  },
+  {
+    "id": "m231",
+    "prompt": "one enemy. two coins. one coin line. one pipe. one loose block."
+  },
+  {
+    "id": "m232",
+    "prompt": "a few enemies. several question blocks. two platforms. one pipe."
+  },
+  {
+    "id": "m233",
+    "prompt": "a few enemies. many question blocks. one platform."
+  },
+  {
+    "id": "m234",
+    "prompt": "floor with one gap. a few question blocks. several platforms. one descending staircase. one loose block."
+  },
+  {
+    "id": "m235",
+    "prompt": "floor with two gaps. two enemies. one platform."
+  },
+  {
+    "id": "m236",
+    "prompt": "full ceiling. a few enemies. one platform. a few pipes. two loose blocks."
+  },
+  {
+    "id": "m237",
+    "prompt": "giant gap with two chunks of floor. two enemies. two platforms. one upside down pipe. one pipe. one rectangular block cluster. two loose blocks."
+  },
+  {
+    "id": "m238",
+    "prompt": "ceiling with one gap. two enemies. one ascending staircase. one pipe."
+  },
+  {
+    "id": "m239",
+    "prompt": "one enemy. two platforms. one upside down pipe. one pipe. a few loose blocks."
+  },
+  {
+    "id": "m240",
+    "prompt": "one enemy. a few coins. one coin line. one tower."
+  },
+  {
+    "id": "m241",
+    "prompt": "two enemies. several coins. two coin lines."
+  },
+  {
+    "id": "m242",
+    "prompt": "one tower. a few loose blocks."
+  },
+  {
+    "id": "m243",
+    "prompt": "one enemy. one question block. one cannon. one platform. one ascending staircase."
+  },
+  {
+    "id": "m244",
+    "prompt": "one enemy. two platforms. one tower. one loose block."
+  },
+  {
+    "id": "m245",
+    "prompt": "several question blocks. a few platforms. one descending staircase. one loose block."
+  },
+  {
+    "id": "m246",
+    "prompt": "two coins. two loose blocks."
+  },
+  {
+    "id": "m247",
+    "prompt": "two enemies. a few question blocks. two platforms. one pipe. one loose block."
+  },
+  {
+    "id": "m248",
+    "prompt": "one enemy. one ascending staircase. one tower."
+  },
+  {
+    "id": "m249",
+    "prompt": "ceiling with one gap. one enemy. a few platforms. one pipe. one tower."
+  },
+  {
+    "id": "m250",
+    "prompt": "several enemies. two pipes. one loose block."
+  },
+  {
+    "id": "m251",
+    "prompt": "a few enemies. one ascending staircase. one pipe. one tower."
+  },
+  {
+    "id": "m252",
+    "prompt": "full floor. two enemies. one platform. one tower."
+  },
+  {
+    "id": "m253",
+    "prompt": "giant gap with two chunks of floor. one enemy. several coins. one coin line. one pipe. two loose blocks."
+  },
+  {
+    "id": "m254",
+    "prompt": "two enemies. two coins. one coin line. one tower. two loose blocks."
+  },
+  {
+    "id": "m255",
+    "prompt": "a few enemies. one loose block."
+  },
+  {
+    "id": "m256",
+    "prompt": "two enemies. one upside down pipe. one pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m257",
+    "prompt": "a few enemies. two platforms. a few upside down pipes. several loose blocks."
+  },
+  {
+    "id": "m258",
+    "prompt": "one enemy. several coins. two coin lines. a few platforms. one loose block."
+  },
+  {
+    "id": "m259",
+    "prompt": "one enemy. a few question blocks. one cannon. one platform."
+  },
+  {
+    "id": "m260",
+    "prompt": "a few question blocks. a few cannons. one platform. one tower."
+  },
+  {
+    "id": "m261",
+    "prompt": "floor with two gaps. full ceiling. several coins. one coin line. one platform. one rectangular block cluster."
+  },
+  {
+    "id": "m262",
+    "prompt": "one enemy. several coins. two coin lines. two platforms. one loose block."
+  },
+  {
+    "id": "m263",
+    "prompt": "a few enemies. two coins. two pipes."
+  },
+  {
+    "id": "m264",
+    "prompt": "two enemies. two question blocks. two platforms. one rectangular block cluster. two loose blocks."
+  },
+  {
+    "id": "m265",
+    "prompt": "one platform. a few loose blocks."
+  },
+  {
+    "id": "m266",
+    "prompt": "floor with several gaps. two enemies."
+  },
+  {
+    "id": "m267",
+    "prompt": "a few enemies. a few question blocks. two platforms. one pipe. two loose blocks."
+  },
+  {
+    "id": "m268",
+    "prompt": "floor with one gap. a few enemies. one question block. two platforms. one loose block."
+  },
+  {
+    "id": "m269",
+    "prompt": "giant gap with a few chunks of floor. one question block. a few platforms. one irregular block cluster."
+  },
+  {
+    "id": "m270",
+    "prompt": "one irregular block cluster. one rectangular block cluster."
+  },
+  {
+    "id": "m271",
+    "prompt": "a few enemies. several question blocks. one platform. one upside down pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m272",
+    "prompt": "one enemy. a few question blocks. one platform. two loose blocks."
+  },
+  {
+    "id": "m273",
+    "prompt": "a few enemies. one platform. one pipe. one irregular block cluster. two loose blocks."
+  },
+  {
+    "id": "m274",
+    "prompt": "a few enemies. a few platforms."
+  },
+  {
+    "id": "m275",
+    "prompt": "several platforms. one pipe."
+  },
+  {
+    "id": "m276",
+    "prompt": "a few enemies. one tower."
+  },
+  {
+    "id": "m277",
+    "prompt": "one enemy. several coins. one coin line. one descending staircase. one pipe. one loose block."
+  },
+  {
+    "id": "m278",
+    "prompt": "floor with two gaps. full ceiling. one ascending staircase. one pipe. one rectangular block cluster. one loose block."
+  },
+  {
+    "id": "m279",
+    "prompt": "two question blocks. a few cannons. one platform. one tower."
+  },
+  {
+    "id": "m280",
+    "prompt": "full floor. two enemies. a few question blocks. a few cannons. one platform."
+  },
+  {
+    "id": "m281",
+    "prompt": "one ascending staircase. one rectangular block cluster."
+  },
+  {
+    "id": "m282",
+    "prompt": "two enemies. two question blocks."
+  },
+  {
+    "id": "m283",
+    "prompt": "one question block. one pipe."
+  },
+  {
+    "id": "m284",
+    "prompt": "two coins. a few platforms."
+  },
+  {
+    "id": "m285",
+    "prompt": "one enemy. a few platforms. one pipe. two loose blocks."
+  },
+  {
+    "id": "m286",
+    "prompt": "floor with two gaps. one question block. one platform."
+  },
+  {
+    "id": "m287",
+    "prompt": "one question block. several coins. one coin line. several platforms."
+  },
+  {
+    "id": "m288",
+    "prompt": "one enemy. one coin. a few platforms. one loose block."
+  },
+  {
+    "id": "m289",
+    "prompt": "one enemy. a few question blocks. one platform. one pipe. one loose block."
+  },
+  {
+    "id": "m290",
+    "prompt": "two coins. one coin line. one platform. one loose block."
+  },
+  {
+    "id": "m291",
+    "prompt": "a few platforms. one tower. one irregular block cluster."
+  },
+  {
+    "id": "m292",
+    "prompt": "full ceiling. a few enemies. two rectangular block clusters."
+  },
+  {
+    "id": "m293",
+    "prompt": "a few coins. several platforms."
+  },
+  {
+    "id": "m294",
+    "prompt": "several enemies. two pipes."
+  },
+  {
+    "id": "m295",
+    "prompt": "several platforms. one tower."
+  },
+  {
+    "id": "m296",
+    "prompt": "a few enemies. several question blocks. a few pipes. one rectangular block cluster."
+  },
+  {
+    "id": "m297",
+    "prompt": "a few enemies. one tower. two loose blocks."
+  },
+  {
+    "id": "m298",
+    "prompt": "a few enemies. two towers. a few loose blocks."
+  },
+  {
+    "id": "m299",
+    "prompt": "a few enemies. one question block. a few platforms. two pipes. two loose blocks."
+  },
+  {
+    "id": "m300",
+    "prompt": "full ceiling. a few enemies. several coins. one coin line. one platform. one ascending staircase. one rectangular block cluster."
+  },
+  {
+    "id": "m301",
+    "prompt": "full ceiling. two enemies. several coins. one coin line. one platform. two irregular block clusters. two loose blocks."
+  },
+  {
+    "id": "m302",
+    "prompt": "one enemy. one platform."
+  },
+  {
+    "id": "m303",
+    "prompt": "one irregular block cluster. one loose block."
+  },
+  {
+    "id": "m304",
+    "prompt": "two enemies. a few pipes."
+  },
+  {
+    "id": "m305",
+    "prompt": "one enemy. several coins. two coin lines. one pipe."
+  },
+  {
+    "id": "m306",
+    "prompt": "a few enemies. many question blocks. a few platforms. one upside down pipe. one pipe. one rectangular block cluster. one loose block."
+  },
+  {
+    "id": "m307",
+    "prompt": "floor with two gaps. one enemy. one descending staircase. one tower. one loose block."
+  },
+  {
+    "id": "m308",
+    "prompt": "two platforms. one loose block."
+  },
+  {
+    "id": "m309",
+    "prompt": "a few enemies. one platform. a few pipes. one rectangular block cluster. one loose block."
+  },
+  {
+    "id": "m310",
+    "prompt": "ceiling with one gap. a few enemies. two platforms. two pipes. two loose blocks."
+  },
+  {
+    "id": "m311",
+    "prompt": "a few enemies. two platforms. one pipe."
+  },
+  {
+    "id": "m312",
+    "prompt": "full floor. one enemy. two cannons. one upside down pipe. two loose blocks."
+  },
+  {
+    "id": "m313",
+    "prompt": "full ceiling. one enemy. one platform. one pipe. two rectangular block clusters."
+  },
+  {
+    "id": "m314",
+    "prompt": "two enemies. one pipe. a few loose blocks."
+  },
+  {
+    "id": "m315",
+    "prompt": "giant gap with one chunk of floor. one enemy. two coins. one coin line. two platforms. one loose block."
+  },
+  {
+    "id": "m316",
+    "prompt": "a few enemies. a few question blocks. one platform. two loose blocks."
+  },
+  {
+    "id": "m317",
+    "prompt": "floor with a few gaps. a few towers. two loose blocks."
+  },
+  {
+    "id": "m318",
+    "prompt": "a few enemies. a few cannons. one platform. one rectangular block cluster."
+  },
+  {
+    "id": "m319",
+    "prompt": "one question block. one platform. one ascending staircase. one descending staircase. one loose block."
+  },
+  {
+    "id": "m320",
+    "prompt": "a few enemies."
+  },
+  {
+    "id": "m321",
+    "prompt": "ceiling with one gap. one platform. one loose block."
+  },
+  {
+    "id": "m322",
+    "prompt": "two enemies. a few platforms. one pipe. one loose block."
+  },
+  {
+    "id": "m323",
+    "prompt": "two towers. one loose block."
+  },
+  {
+    "id": "m324",
+    "prompt": "one enemy. a few coins. one coin line. one platform. two loose blocks."
+  },
+  {
+    "id": "m325",
+    "prompt": "two enemies. two platforms."
+  },
+  {
+    "id": "m326",
+    "prompt": "full floor. a few enemies. one platform. two loose blocks."
+  },
+  {
+    "id": "m327",
+    "prompt": "giant gap with one chunk of floor. one platform. one ascending staircase. one tower."
+  },
+  {
+    "id": "m328",
+    "prompt": "floor with one gap. a few enemies. two coins. one coin line. a few platforms. one ascending staircase."
+  },
+  {
+    "id": "m329",
+    "prompt": "several platforms."
+  },
+  {
+    "id": "m330",
+    "prompt": "a few enemies. two pipes."
+  },
+  {
+    "id": "m331",
+    "prompt": "two enemies. one question block. one cannon. one pipe. one loose block."
+  },
+  {
+    "id": "m332",
+    "prompt": "full ceiling. one enemy. two platforms. one pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m333",
+    "prompt": "several coins. one coin line. one platform. one rectangular block cluster. a few loose blocks."
+  },
+  {
+    "id": "m334",
+    "prompt": "several loose blocks."
+  },
+  {
+    "id": "m335",
+    "prompt": "one ascending staircase. one descending staircase. one pipe. one tower."
+  },
+  {
+    "id": "m336",
+    "prompt": "a few enemies. several question blocks. several platforms. two rectangular block clusters. one irregular block cluster."
+  },
+  {
+    "id": "m337",
+    "prompt": "full ceiling. two enemies. several coins. one coin line. one platform. two rectangular block clusters. two irregular block clusters."
+  },
+  {
+    "id": "m338",
+    "prompt": "two enemies. two question blocks. one platform. two loose blocks."
+  },
+  {
+    "id": "m339",
+    "prompt": "a few enemies. two platforms. one pipe. two loose blocks."
+  },
+  {
+    "id": "m340",
+    "prompt": "two enemies. several coins. one coin line. one platform. two pipes. a few loose blocks."
+  },
+  {
+    "id": "m341",
+    "prompt": "floor with one gap. one enemy. several question blocks. one platform. two pipes. one rectangular block cluster."
+  },
+  {
+    "id": "m342",
+    "prompt": "ceiling with one gap. a few enemies. two upside down pipes. one tower."
+  },
+  {
+    "id": "m343",
+    "prompt": "one enemy. one platform. one loose block."
+  },
+  {
+    "id": "m344",
+    "prompt": "two enemies. a few question blocks. a few platforms. one pipe."
+  },
+  {
+    "id": "m345",
+    "prompt": "giant gap with two chunks of floor. several coins. two coin lines. one platform."
+  },
+  {
+    "id": "m346",
+    "prompt": "a few enemies. several loose blocks."
+  },
+  {
+    "id": "m347",
+    "prompt": "one ascending staircase. two loose blocks."
+  },
+  {
+    "id": "m348",
+    "prompt": "a few enemies. several coins. one coin line. two platforms. one ascending staircase. one loose block."
+  },
+  {
+    "id": "m349",
+    "prompt": "giant gap with a few chunks of floor. ceiling with one gap. one enemy. one platform. one pipe. two towers. two loose blocks."
+  },
+  {
+    "id": "m350",
+    "prompt": "full ceiling. a few enemies. two question blocks. one platform. one pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m351",
+    "prompt": "one enemy. one ascending staircase. two pipes. one loose block."
+  },
+  {
+    "id": "m352",
+    "prompt": "one enemy. a few coins. one coin line. one platform. one pipe. one loose block."
+  },
+  {
+    "id": "m353",
+    "prompt": "a few enemies. one upside down pipe. one pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m354",
+    "prompt": "giant gap with a few chunks of floor. one enemy. a few question blocks. a few platforms."
+  },
+  {
+    "id": "m355",
+    "prompt": "one question block. a few platforms. one ascending staircase. one loose block."
+  },
+  {
+    "id": "m356",
+    "prompt": "full ceiling. several enemies. two question blocks. one platform. one pipe. a few rectangular block clusters."
+  },
+  {
+    "id": "m357",
+    "prompt": "one enemy. two coins. two platforms."
+  },
+  {
+    "id": "m358",
+    "prompt": "giant gap with two chunks of floor. one tower. one rectangular block cluster."
+  },
+  {
+    "id": "m359",
+    "prompt": "one coin. one platform."
+  },
+  {
+    "id": "m360",
+    "prompt": "full floor. a few enemies. a few question blocks. one platform. one upside down pipe. one rectangular block cluster. one tower."
+  },
+  {
+    "id": "m361",
+    "prompt": "a few enemies. one platform. one tower. one loose block."
+  },
+  {
+    "id": "m362",
+    "prompt": "full ceiling. several enemies. one ascending staircase. two pipes. two rectangular block clusters. one tower."
+  },
+  {
+    "id": "m363",
+    "prompt": "a few enemies. two question blocks. a few platforms. two pipes."
+  },
+  {
+    "id": "m364",
+    "prompt": "floor with one gap. a few enemies. a few coins. one coin line. a few platforms. one ascending staircase. one loose block."
+  },
+  {
+    "id": "m365",
+    "prompt": "full floor. one enemy. two question blocks. a few cannons. one platform."
+  },
+  {
+    "id": "m366",
+    "prompt": "ceiling with one gap. two enemies. several question blocks. one platform."
+  },
+  {
+    "id": "m367",
+    "prompt": "floor with one gap. a few enemies. a few coins. one coin line. one irregular block cluster."
+  },
+  {
+    "id": "m368",
+    "prompt": "ceiling with one gap. two enemies. one ascending staircase. one tower. two loose blocks."
+  },
+  {
+    "id": "m369",
+    "prompt": "several enemies. a few pipes."
+  },
+  {
+    "id": "m370",
+    "prompt": "one question block. a few coins. one coin line. one tower."
+  },
+  {
+    "id": "m371",
+    "prompt": "a few enemies. a few question blocks. two platforms. one pipe. one tower."
+  },
+  {
+    "id": "m372",
+    "prompt": "one enemy. a few coins. one coin line. two platforms. a few loose blocks."
+  },
+  {
+    "id": "m373",
+    "prompt": "full floor. a few question blocks. several cannons. one platform. one tower."
+  },
+  {
+    "id": "m374",
+    "prompt": "a few enemies. one ascending staircase. one tower. one loose block."
+  },
+  {
+    "id": "m375",
+    "prompt": "floor with one gap. ceiling with one gap. a few platforms. one ascending staircase. one rectangular block cluster."
+  },
+  {
+    "id": "m376",
+    "prompt": "two enemies. two pipes. two loose blocks."
+  },
+  {
+    "id": "m377",
+    "prompt": "one enemy. two cannons. two platforms. one pipe. one loose block."
+  },
+  {
+    "id": "m378",
+    "prompt": "one enemy. two question blocks. one platform. two pipes. one tower."
+  },
+  {
+    "id": "m379",
+    "prompt": "ceiling with one gap. a few enemies. one platform. one rectangular block cluster. one irregular block cluster. one loose block."
+  },
+  {
+    "id": "m380",
+    "prompt": "two enemies. two platforms. two upside down pipes. one rectangular block cluster. two loose blocks."
+  },
+  {
+    "id": "m381",
+    "prompt": "one enemy. one tower."
+  },
+  {
+    "id": "m382",
+    "prompt": "one enemy. one coin. two platforms."
+  },
+  {
+    "id": "m383",
+    "prompt": "two enemies. two ascending staircases. one pipe. one tower."
+  },
+  {
+    "id": "m384",
+    "prompt": "giant gap with two chunks of floor. one enemy. a few coins. one coin line. one descending staircase. one pipe. one tower."
+  },
+  {
+    "id": "m385",
+    "prompt": "two enemies. one pipe. one irregular block cluster. one loose block."
+  },
+  {
+    "id": "m386",
+    "prompt": "full ceiling. one platform. one rectangular block cluster. one loose block."
+  },
+  {
+    "id": "m387",
+    "prompt": "full ceiling. one enemy. one coin. one irregular block cluster. a few towers. a few loose blocks."
+  },
+  {
+    "id": "m388",
+    "prompt": "two enemies. one question block. one platform. one upside down pipe. one pipe. one rectangular block cluster. one loose block."
+  },
+  {
+    "id": "m389",
+    "prompt": "ceiling with one gap. one enemy. one coin. a few platforms. one ascending staircase. one irregular block cluster."
+  },
+  {
+    "id": "m390",
+    "prompt": "one question block. two coins. one coin line. two platforms. one loose block."
+  },
+  {
+    "id": "m391",
+    "prompt": "a few enemies. two coins. one coin line. two platforms."
+  },
+  {
+    "id": "m392",
+    "prompt": "a few enemies. a few question blocks. two platforms. two loose blocks."
+  },
+  {
+    "id": "m393",
+    "prompt": "a few enemies. several question blocks. two platforms. one pipe. one tower."
+  },
+  {
+    "id": "m394",
+    "prompt": "one enemy. several coins. two coin lines. several platforms. two loose blocks."
+  },
+  {
+    "id": "m395",
+    "prompt": "several enemies."
+  },
+  {
+    "id": "m396",
+    "prompt": "one enemy. one platform. one pipe. one loose block."
+  },
+  {
+    "id": "m397",
+    "prompt": "a few enemies. many question blocks. one platform. one upside down pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m398",
+    "prompt": "full ceiling. a few enemies. a few question blocks. one platform. two upside down pipes. one rectangular block cluster."
+  },
+  {
+    "id": "m399",
+    "prompt": "one enemy. several coins. one coin line. two platforms."
+  },
+  {
+    "id": "m400",
+    "prompt": "full ceiling. one enemy. two coins. one platform. one pipe. two rectangular block clusters."
+  },
+  {
+    "id": "m401",
+    "prompt": "two question blocks. one platform. one irregular block cluster."
+  },
+  {
+    "id": "m402",
+    "prompt": "two enemies. one coin. one platform. one pipe. one loose block."
+  },
+  {
+    "id": "m403",
+    "prompt": "full floor. a few enemies. one platform. one ascending staircase. one loose block."
+  },
+  {
+    "id": "m404",
+    "prompt": "full floor. two towers."
+  },
+  {
+    "id": "m405",
+    "prompt": "several coins. two coin lines. a few platforms. one loose block."
+  },
+  {
+    "id": "m406",
+    "prompt": "one coin. a few loose blocks."
+  },
+  {
+    "id": "m407",
+    "prompt": "a few enemies. several question blocks. a few platforms. two pipes. one rectangular block cluster."
+  },
+  {
+    "id": "m408",
+    "prompt": "full ceiling. one enemy. one pipe. one rectangular block cluster. one irregular block cluster."
+  },
+  {
+    "id": "m409",
+    "prompt": "full ceiling. two enemies. several coins. one coin line. one platform. a few rectangular block clusters."
+  },
+  {
+    "id": "m410",
+    "prompt": "giant gap with one chunk of floor. a few enemies. two platforms. one loose block."
+  },
+  {
+    "id": "m411",
+    "prompt": "one enemy. one cannon. one platform. one upside down pipe. a few loose blocks."
+  },
+  {
+    "id": "m412",
+    "prompt": "giant gap with two chunks of floor. one question block. a few coins. one coin line. one platform."
+  },
+  {
+    "id": "m413",
+    "prompt": "a few enemies. several question blocks. one platform. one pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m414",
+    "prompt": "two enemies. one coin."
+  },
+  {
+    "id": "m415",
+    "prompt": "full floor. two question blocks. two platforms. one ascending staircase. one descending staircase."
+  },
+  {
+    "id": "m416",
+    "prompt": "one enemy. one cannon."
+  },
+  {
+    "id": "m417",
+    "prompt": "full ceiling. a few enemies. one upside down pipe. two pipes. two rectangular block clusters."
+  },
+  {
+    "id": "m418",
+    "prompt": "giant gap with a few chunks of floor. one enemy. one platform. two towers. two loose blocks."
+  },
+  {
+    "id": "m419",
+    "prompt": "full ceiling. one enemy. one ascending staircase. two loose blocks."
+  },
+  {
+    "id": "m420",
+    "prompt": "one enemy. one question block. one coin. a few platforms. one loose block."
+  },
+  {
+    "id": "m421",
+    "prompt": "a few enemies. a few platforms. one pipe. one loose block."
+  },
+  {
+    "id": "m422",
+    "prompt": "floor with one gap. full ceiling. one enemy. one ascending staircase. one pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m423",
+    "prompt": "one enemy. two cannons. one loose block."
+  },
+  {
+    "id": "m424",
+    "prompt": "one enemy. one question block. a few coins. one coin line. two platforms. one loose block."
+  },
+  {
+    "id": "m425",
+    "prompt": "floor with two gaps. one platform. two pipes."
+  },
+  {
+    "id": "m426",
+    "prompt": "ceiling with two gaps. one enemy. a few platforms. one pipe. one loose block."
+  },
+  {
+    "id": "m427",
+    "prompt": "two enemies. two cannons."
+  },
+  {
+    "id": "m428",
+    "prompt": "full ceiling. two enemies. two coins. one coin line. one platform. one ascending staircase. one pipe. one rectangular block cluster. one tower."
+  },
+  {
+    "id": "m429",
+    "prompt": "two question blocks."
+  },
+  {
+    "id": "m430",
+    "prompt": "a few enemies. two platforms. a few upside down pipes. one rectangular block cluster. a few loose blocks."
+  },
+  {
+    "id": "m431",
+    "prompt": "one enemy. two pipes. two loose blocks."
+  },
+  {
+    "id": "m432",
+    "prompt": "two coins. one coin line. a few platforms. two loose blocks."
+  },
+  {
+    "id": "m433",
+    "prompt": "one question block. two coins. one coin line."
+  },
+  {
+    "id": "m434",
+    "prompt": "one ascending staircase. one pipe. one tower."
+  },
+  {
+    "id": "m435",
+    "prompt": "a few enemies. two platforms. one ascending staircase. one pipe. one irregular block cluster. one loose block."
+  },
+  {
+    "id": "m436",
+    "prompt": "two enemies. one coin. one platform. one ascending staircase. one pipe. one tower."
+  },
+  {
+    "id": "m437",
+    "prompt": "floor with one gap. a few enemies. two question blocks. two pipes."
+  },
+  {
+    "id": "m438",
+    "prompt": "one enemy. one question block. two cannons. a few platforms. one tower."
+  },
+  {
+    "id": "m439",
+    "prompt": "a few enemies. one platform. one pipe. one tower. two loose blocks."
+  },
+  {
+    "id": "m440",
+    "prompt": "ceiling with one gap. one enemy. several coins. one coin line. one pipe."
+  },
+  {
+    "id": "m441",
+    "prompt": "floor with a few gaps. two enemies. one tower. two loose blocks."
+  },
+  {
+    "id": "m442",
+    "prompt": "ceiling with one gap. one enemy. several question blocks. a few platforms. two rectangular block clusters."
+  },
+  {
+    "id": "m443",
+    "prompt": "a few enemies. a few platforms. one pipe."
+  },
+  {
+    "id": "m444",
+    "prompt": "a few enemies. a few coins. one coin line. one pipe."
+  },
+  {
+    "id": "m445",
+    "prompt": "a few enemies. a few coins. one coin line. two platforms. one loose block."
+  },
+  {
+    "id": "m446",
+    "prompt": "full ceiling. two enemies. two question blocks. one platform. two rectangular block clusters."
+  },
+  {
+    "id": "m447",
+    "prompt": "two enemies. several question blocks. a few platforms. one upside down pipe. one pipe. one rectangular block cluster. one loose block."
+  },
+  {
+    "id": "m448",
+    "prompt": "a few coins. one coin line. a few platforms."
+  },
+  {
+    "id": "m449",
+    "prompt": "full ceiling. two coins. one coin line. one platform. two rectangular block clusters."
+  },
+  {
+    "id": "m450",
+    "prompt": "two enemies. one question block. two ascending staircases. one tower."
+  },
+  {
+    "id": "m451",
+    "prompt": "one ascending staircase. one loose block."
+  },
+  {
+    "id": "m452",
+    "prompt": "floor with two gaps. a few enemies. two question blocks. two platforms. one upside down pipe. one pipe."
+  },
+  {
+    "id": "m453",
+    "prompt": "two enemies. a few question blocks. one pipe."
+  },
+  {
+    "id": "m454",
+    "prompt": "one enemy. several question blocks. a few cannons. two platforms."
+  },
+  {
+    "id": "m455",
+    "prompt": "two enemies. one cannon. two platforms. one ascending staircase. one rectangular block cluster."
+  },
+  {
+    "id": "m456",
+    "prompt": "one coin. two loose blocks."
+  },
+  {
+    "id": "m457",
+    "prompt": "ceiling with one gap. one enemy. one loose block."
+  },
+  {
+    "id": "m458",
+    "prompt": "two enemies. two cannons. one upside down pipe. two loose blocks."
+  },
+  {
+    "id": "m459",
+    "prompt": "ceiling with one gap. one enemy. a few platforms. one irregular block cluster."
+  },
+  {
+    "id": "m460",
+    "prompt": "two enemies. one question block. two pipes. one loose block."
+  },
+  {
+    "id": "m461",
+    "prompt": "one platform. several loose blocks."
+  },
+  {
+    "id": "m462",
+    "prompt": "full ceiling. several enemies. two platforms. a few pipes."
+  },
+  {
+    "id": "m463",
+    "prompt": "several enemies. a few pipes. one loose block."
+  },
+  {
+    "id": "m464",
+    "prompt": "floor with one gap. a few platforms. one loose block."
+  },
+  {
+    "id": "m465",
+    "prompt": "one pipe. one tower."
+  },
+  {
+    "id": "m466",
+    "prompt": "two enemies. two cannons. one platform. one rectangular block cluster."
+  },
+  {
+    "id": "m467",
+    "prompt": "several enemies. many question blocks. two platforms. one loose block."
+  },
+  {
+    "id": "m468",
+    "prompt": "one question block. a few coins. one coin line. two platforms. two loose blocks."
+  },
+  {
+    "id": "m469",
+    "prompt": "one enemy. a few platforms. one tower. one loose block."
+  },
+  {
+    "id": "m470",
+    "prompt": "floor with two gaps. one enemy. one pipe. one loose block."
+  },
+  {
+    "id": "m471",
+    "prompt": "floor with two gaps. two enemies. many question blocks. two platforms. one loose block."
+  },
+  {
+    "id": "m472",
+    "prompt": "giant gap with one chunk of floor. a few coins. a few platforms. one loose block."
+  },
+  {
+    "id": "m473",
+    "prompt": "a few enemies. many question blocks. one platform. one upside down pipe. one pipe. two loose blocks."
+  },
+  {
+    "id": "m474",
+    "prompt": "full ceiling. a few enemies. a few coins. one coin line. one rectangular block cluster."
+  },
+  {
+    "id": "m475",
+    "prompt": "one enemy. a few coins. one coin line. one platform. one pipe."
+  },
+  {
+    "id": "m476",
+    "prompt": "floor with one gap. full ceiling. several enemies. one ascending staircase. two pipes. two rectangular block clusters. one tower. two loose blocks."
+  },
+  {
+    "id": "m477",
+    "prompt": "one question block. one loose block."
+  },
+  {
+    "id": "m478",
+    "prompt": "one descending staircase."
+  },
+  {
+    "id": "m479",
+    "prompt": "two enemies. two ascending staircases."
+  },
+  {
+    "id": "m480",
+    "prompt": "one enemy. one loose block."
+  },
+  {
+    "id": "m481",
+    "prompt": "ceiling with one gap. two enemies. several question blocks. one platform. a few loose blocks."
+  },
+  {
+    "id": "m482",
+    "prompt": "giant gap with one chunk of floor. two platforms. one pipe."
+  },
+  {
+    "id": "m483",
+    "prompt": "floor with one gap. a few enemies. several question blocks. one platform. two pipes. one loose block."
+  },
+  {
+    "id": "m484",
+    "prompt": "a few enemies. one question block. two platforms. two loose blocks."
+  },
+  {
+    "id": "m485",
+    "prompt": "a few enemies. a few question blocks. one platform. one upside down pipe. two loose blocks."
+  },
+  {
+    "id": "m486",
+    "prompt": "several enemies. one pipe."
+  },
+  {
+    "id": "m487",
+    "prompt": "one enemy. one cannon. one platform. one ascending staircase. one tower. one loose block."
+  },
+  {
+    "id": "m488",
+    "prompt": "one enemy. one coin."
+  },
+  {
+    "id": "m489",
+    "prompt": "two enemies. one platform. a few loose blocks."
+  },
+  {
+    "id": "m490",
+    "prompt": "floor with one gap. a few enemies. one question block. one pipe. one tower."
+  },
+  {
+    "id": "m491",
+    "prompt": "a few towers. one loose block."
+  },
+  {
+    "id": "m492",
+    "prompt": "giant gap with one chunk of floor. one enemy. one platform. one irregular block cluster. one loose block."
+  },
+  {
+    "id": "m493",
+    "prompt": "a few enemies. several coins. two coin lines. one platform. one ascending staircase. one pipe."
+  },
+  {
+    "id": "m494",
+    "prompt": "one enemy. two cannons. one platform. one pipe. one loose block."
+  },
+  {
+    "id": "m495",
+    "prompt": "one enemy. a few cannons."
+  },
+  {
+    "id": "m496",
+    "prompt": "floor with two gaps. two enemies. one platform. one upside down pipe. one pipe. one rectangular block cluster. one loose block."
+  },
+  {
+    "id": "m497",
+    "prompt": "full ceiling. one enemy. one pipe. one tower."
+  },
+  {
+    "id": "m498",
+    "prompt": "full floor. two enemies. one coin. one pipe. one loose block."
+  },
+  {
+    "id": "m499",
+    "prompt": "a few enemies. two platforms. one pipe. one tower."
+  },
+  {
+    "id": "m500",
+    "prompt": "full floor. a few enemies. two platforms. one pipe. one tower. two loose blocks."
+  },
+  {
+    "id": "m3_0501",
+    "prompt": "a few enemies. a few question blocks. several coins."
+  },
+  {
+    "id": "m3_0502",
+    "prompt": "one enemy. one cannon. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0503",
+    "prompt": "one enemy. a few cannons. one upside down pipe. a few irregular block clusters. a few loose blocks."
+  },
+  {
+    "id": "m3_0504",
+    "prompt": "one enemy. a few platforms. two pipes. two loose blocks."
+  },
+  {
+    "id": "m3_0505",
+    "prompt": "one enemy. two cannons. one pipe. two irregular block clusters. several loose blocks."
+  },
+  {
+    "id": "m3_0506",
+    "prompt": "ceiling with one gap."
+  },
+  {
+    "id": "m3_0507",
+    "prompt": "two enemies. several coins. two coin lines. one platform. two loose blocks."
+  },
+  {
+    "id": "m3_0508",
+    "prompt": "a few enemies. one coin line. two platforms. one upside down pipe. two towers."
+  },
+  {
+    "id": "m3_0509",
+    "prompt": "full ceiling. one enemy. two descending staircases. two upside down pipes. several loose blocks."
+  },
+  {
+    "id": "m3_0510",
+    "prompt": "several enemies. two question blocks. a few coins. two platforms."
+  },
+  {
+    "id": "m3_0511",
+    "prompt": "one enemy. two coins. one coin line."
+  },
+  {
+    "id": "m3_0512",
+    "prompt": "a few enemies. two cannons. two descending staircases."
+  },
+  {
+    "id": "m3_0513",
+    "prompt": "one enemy. one cannon. one pipe. one loose block."
+  },
+  {
+    "id": "m3_0514",
+    "prompt": "a few enemies. two question blocks. one platform. one pipe. one loose block."
+  },
+  {
+    "id": "m3_0515",
+    "prompt": "one enemy. a few question blocks. one coin line. one platform."
+  },
+  {
+    "id": "m3_0516",
+    "prompt": "a few enemies. one descending staircase. two upside down pipes. a few rectangular block clusters."
+  },
+  {
+    "id": "m3_0517",
+    "prompt": "one enemy. several pipes. a few towers."
+  },
+  {
+    "id": "m3_0518",
+    "prompt": "one enemy. a few question blocks."
+  },
+  {
+    "id": "m3_0519",
+    "prompt": "two enemies. many question blocks. one cannon. a few coin lines. one platform. one descending staircase."
+  },
+  {
+    "id": "m3_0520",
+    "prompt": "two enemies. two coin lines. one loose block."
+  },
+  {
+    "id": "m3_0521",
+    "prompt": "two enemies. several coins. one coin line. one pipe. two loose blocks."
+  },
+  {
+    "id": "m3_0522",
+    "prompt": "two enemies. two coin lines. a few platforms. several loose blocks."
+  },
+  {
+    "id": "m3_0523",
+    "prompt": "one enemy. two ascending staircases. one loose block."
+  },
+  {
+    "id": "m3_0524",
+    "prompt": "several enemies. one descending staircase. two pipes. several loose blocks."
+  },
+  {
+    "id": "m3_0525",
+    "prompt": "full ceiling. a few enemies. a few pipes. two towers. several loose blocks."
+  },
+  {
+    "id": "m3_0526",
+    "prompt": "one enemy. several question blocks. one platform. a few pipes. one loose block."
+  },
+  {
+    "id": "m3_0527",
+    "prompt": "several coins. two coin lines. several platforms."
+  },
+  {
+    "id": "m3_0528",
+    "prompt": "several enemies. several question blocks. one descending staircase. two pipes."
+  },
+  {
+    "id": "m3_0529",
+    "prompt": "a few enemies. one coin. two platforms."
+  },
+  {
+    "id": "m3_0530",
+    "prompt": "a few enemies. several question blocks. two upside down pipes. one rectangular block cluster. one irregular block cluster."
+  },
+  {
+    "id": "m3_0531",
+    "prompt": "a few enemies. two question blocks. one platform."
+  },
+  {
+    "id": "m3_0532",
+    "prompt": "a few enemies. a few platforms. two upside down pipes. a few loose blocks."
+  },
+  {
+    "id": "m3_0533",
+    "prompt": "two enemies. two coin lines. one platform. one loose block."
+  },
+  {
+    "id": "m3_0534",
+    "prompt": "full ceiling. a few enemies. one pipe. several towers."
+  },
+  {
+    "id": "m3_0535",
+    "prompt": "two enemies. several question blocks. two cannons. a few rectangular block clusters. two towers."
+  },
+  {
+    "id": "m3_0536",
+    "prompt": "a few enemies. two platforms. a few upside down pipes. two rectangular block clusters. two loose blocks."
+  },
+  {
+    "id": "m3_0537",
+    "prompt": "a few enemies. one question block. two cannons. a few rectangular block clusters. several towers."
+  },
+  {
+    "id": "m3_0538",
+    "prompt": "ceiling with two gaps. one enemy. a few platforms. two upside down pipes."
+  },
+  {
+    "id": "m3_0539",
+    "prompt": "two enemies. two ascending staircases. two pipes."
+  },
+  {
+    "id": "m3_0540",
+    "prompt": "one enemy. a few coins. one coin line. one platform. two towers."
+  },
+  {
+    "id": "m3_0541",
+    "prompt": "a few enemies. many question blocks. a few pipes. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0542",
+    "prompt": "ceiling with two gaps. two enemies. one cannon. one descending staircase. a few rectangular block clusters."
+  },
+  {
+    "id": "m3_0543",
+    "prompt": "a few enemies. several question blocks. a few platforms. one pipe. one loose block."
+  },
+  {
+    "id": "m3_0544",
+    "prompt": "two enemies. one coin. two pipes."
+  },
+  {
+    "id": "m3_0545",
+    "prompt": "ceiling with one gap. two enemies. two cannons. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0546",
+    "prompt": "a few enemies. two coin lines. one platform. two loose blocks."
+  },
+  {
+    "id": "m3_0547",
+    "prompt": "several enemies. a few platforms. one loose block."
+  },
+  {
+    "id": "m3_0548",
+    "prompt": "one enemy. one cannon. two coin lines. a few platforms. two towers. a few loose blocks."
+  },
+  {
+    "id": "m3_0549",
+    "prompt": "a few enemies. one pipe. a few loose blocks."
+  },
+  {
+    "id": "m3_0550",
+    "prompt": "two enemies. a few platforms. a few upside down pipes."
+  },
+  {
+    "id": "m3_0551",
+    "prompt": "one enemy. one question block. a few coins. one coin line. two platforms."
+  },
+  {
+    "id": "m3_0552",
+    "prompt": "a few enemies. one question block. many coins."
+  },
+  {
+    "id": "m3_0553",
+    "prompt": "a few enemies. several coins. two loose blocks."
+  },
+  {
+    "id": "m3_0554",
+    "prompt": "several enemies. two question blocks. several coins. two upside down pipes. two rectangular block clusters. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0555",
+    "prompt": "two enemies. many question blocks. several coins. one descending staircase. a few pipes. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0556",
+    "prompt": "two enemies. a few upside down pipes. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0557",
+    "prompt": "two enemies. one descending staircase. a few pipes. a few loose blocks."
+  },
+  {
+    "id": "m3_0558",
+    "prompt": "ceiling with one gap. one enemy. several platforms. one upside down pipe."
+  },
+  {
+    "id": "m3_0559",
+    "prompt": "a few enemies. one platform. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0560",
+    "prompt": "a few coins. two coin lines. two platforms."
+  },
+  {
+    "id": "m3_0561",
+    "prompt": "several enemies. one cannon. one ascending staircase. a few pipes. two loose blocks."
+  },
+  {
+    "id": "m3_0562",
+    "prompt": "one enemy. one question block. a few coins. one coin line. a few platforms."
+  },
+  {
+    "id": "m3_0563",
+    "prompt": "full ceiling. several enemies. two cannons. one descending staircase."
+  },
+  {
+    "id": "m3_0564",
+    "prompt": "a few enemies. two cannons. one pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0565",
+    "prompt": "full ceiling. a few enemies. many question blocks. two pipes. one irregular block cluster."
+  },
+  {
+    "id": "m3_0566",
+    "prompt": "full ceiling. a few enemies. two pipes. a few irregular block clusters. one loose block."
+  },
+  {
+    "id": "m3_0567",
+    "prompt": "full ceiling. one enemy. a few cannons. two ascending staircases. one tower."
+  },
+  {
+    "id": "m3_0568",
+    "prompt": "several enemies. a few coins. two descending staircases. several pipes. a few rectangular block clusters."
+  },
+  {
+    "id": "m3_0569",
+    "prompt": "one enemy. a few coins. one coin line. two platforms. two loose blocks."
+  },
+  {
+    "id": "m3_0570",
+    "prompt": "a few enemies. one coin. several platforms. one loose block."
+  },
+  {
+    "id": "m3_0571",
+    "prompt": "one coin. one platform. two loose blocks."
+  },
+  {
+    "id": "m3_0572",
+    "prompt": "two enemies. one cannon. two pipes. a few rectangular block clusters. two loose blocks."
+  },
+  {
+    "id": "m3_0573",
+    "prompt": "full ceiling. two enemies. one pipe. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0574",
+    "prompt": "two enemies. a few question blocks. several coins. two platforms."
+  },
+  {
+    "id": "m3_0575",
+    "prompt": "ceiling with one gap. two enemies. two ascending staircases. two pipes. several towers."
+  },
+  {
+    "id": "m3_0576",
+    "prompt": "one enemy. one question block. two pipes. one loose block."
+  },
+  {
+    "id": "m3_0577",
+    "prompt": "a few enemies. a few pipes. one tower. two loose blocks."
+  },
+  {
+    "id": "m3_0578",
+    "prompt": "one enemy. one ascending staircase. one upside down pipe."
+  },
+  {
+    "id": "m3_0579",
+    "prompt": "one enemy. several platforms. one loose block."
+  },
+  {
+    "id": "m3_0580",
+    "prompt": "several enemies. a few cannons. a few coin lines. one ascending staircase. a few towers."
+  },
+  {
+    "id": "m3_0581",
+    "prompt": "one enemy. many question blocks. two coin lines. one pipe. two irregular block clusters. several towers."
+  },
+  {
+    "id": "m3_0582",
+    "prompt": "several enemies. one ascending staircase. a few upside down pipes. several towers. several loose blocks."
+  },
+  {
+    "id": "m3_0583",
+    "prompt": "one enemy. one descending staircase. two upside down pipes. two pipes. two loose blocks."
+  },
+  {
+    "id": "m3_0584",
+    "prompt": "a few enemies. one cannon. two descending staircases."
+  },
+  {
+    "id": "m3_0585",
+    "prompt": "two enemies. a few question blocks. two coins. several platforms."
+  },
+  {
+    "id": "m3_0586",
+    "prompt": "a few enemies. one ascending staircase. a few upside down pipes. a few irregular block clusters. one loose block."
+  },
+  {
+    "id": "m3_0587",
+    "prompt": "two enemies. one platform. one irregular block cluster. one loose block."
+  },
+  {
+    "id": "m3_0588",
+    "prompt": "ceiling with two gaps. two enemies. one cannon. two descending staircases."
+  },
+  {
+    "id": "m3_0589",
+    "prompt": "ceiling with one gap. several enemies. two descending staircases. two upside down pipes."
+  },
+  {
+    "id": "m3_0590",
+    "prompt": "full ceiling. one enemy. one platform. one pipe. one rectangular block cluster. one loose block."
+  },
+  {
+    "id": "m3_0591",
+    "prompt": "full ceiling. a few enemies. several pipes. one irregular block cluster. several loose blocks."
+  },
+  {
+    "id": "m3_0592",
+    "prompt": "two enemies. several question blocks. one ascending staircase. one descending staircase. one pipe."
+  },
+  {
+    "id": "m3_0593",
+    "prompt": "a few coins. one coin line. one platform. one rectangular block cluster. a few loose blocks."
+  },
+  {
+    "id": "m3_0594",
+    "prompt": "full ceiling. several enemies. several question blocks. two cannons. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0595",
+    "prompt": "two enemies. one upside down pipe. one tower."
+  },
+  {
+    "id": "m3_0596",
+    "prompt": "full ceiling. one enemy. a few cannons. a few platforms."
+  },
+  {
+    "id": "m3_0597",
+    "prompt": "one enemy. one question block. two descending staircases. a few pipes."
+  },
+  {
+    "id": "m3_0598",
+    "prompt": "a few enemies. two upside down pipes. two rectangular block clusters. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0599",
+    "prompt": "several enemies. one question block. two ascending staircases. one pipe."
+  },
+  {
+    "id": "m3_0600",
+    "prompt": "one enemy. two platforms. one pipe. two loose blocks."
+  },
+  {
+    "id": "m3_0601",
+    "prompt": "ceiling with two gaps. two enemies. one descending staircase. two pipes. two irregular block clusters."
+  },
+  {
+    "id": "m3_0602",
+    "prompt": "two enemies. one irregular block cluster. one loose block."
+  },
+  {
+    "id": "m3_0603",
+    "prompt": "a few enemies. two question blocks. one platform. one loose block."
+  },
+  {
+    "id": "m3_0604",
+    "prompt": "two enemies. one question block. one ascending staircase. two pipes."
+  },
+  {
+    "id": "m3_0605",
+    "prompt": "one enemy. many coins. one descending staircase. two pipes. two towers. several loose blocks."
+  },
+  {
+    "id": "m3_0606",
+    "prompt": "two enemies. one cannon. one pipe."
+  },
+  {
+    "id": "m3_0607",
+    "prompt": "full ceiling. a few enemies. a few pipes. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0608",
+    "prompt": "two enemies. one question block. a few coins. one coin line. a few platforms. one loose block."
+  },
+  {
+    "id": "m3_0609",
+    "prompt": "two enemies. one cannon. two ascending staircases. one loose block."
+  },
+  {
+    "id": "m3_0610",
+    "prompt": "two enemies. several coins. one coin line. two platforms. two pipes. one loose block."
+  },
+  {
+    "id": "m3_0611",
+    "prompt": "two coins. two platforms. one loose block."
+  },
+  {
+    "id": "m3_0612",
+    "prompt": "one enemy. two question blocks. two descending staircases. two pipes."
+  },
+  {
+    "id": "m3_0613",
+    "prompt": "ceiling with one gap. one enemy. two ascending staircases. two descending staircases. two pipes."
+  },
+  {
+    "id": "m3_0614",
+    "prompt": "several enemies. a few platforms. a few loose blocks."
+  },
+  {
+    "id": "m3_0615",
+    "prompt": "several enemies. several cannons. a few platforms."
+  },
+  {
+    "id": "m3_0616",
+    "prompt": "two enemies. two question blocks. two descending staircases. two pipes. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0617",
+    "prompt": "two enemies. one cannon. two pipes. a few loose blocks."
+  },
+  {
+    "id": "m3_0618",
+    "prompt": "full ceiling. several coins. one coin line. one platform. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0619",
+    "prompt": "one enemy. two question blocks. two coins."
+  },
+  {
+    "id": "m3_0620",
+    "prompt": "ceiling with two gaps. a few enemies. two ascending staircases. a few upside down pipes. a few loose blocks."
+  },
+  {
+    "id": "m3_0621",
+    "prompt": "a few enemies. one cannon. one platform. one pipe. several loose blocks."
+  },
+  {
+    "id": "m3_0622",
+    "prompt": "a few enemies. two platforms. one pipe. a few loose blocks."
+  },
+  {
+    "id": "m3_0623",
+    "prompt": "one enemy. a few question blocks. two coin lines. one ascending staircase. two upside down pipes. a few towers."
+  },
+  {
+    "id": "m3_0624",
+    "prompt": "one enemy. two question blocks. a few coin lines. two platforms."
+  },
+  {
+    "id": "m3_0625",
+    "prompt": "several enemies. a few question blocks. a few coins."
+  },
+  {
+    "id": "m3_0626",
+    "prompt": "one enemy. one irregular block cluster."
+  },
+  {
+    "id": "m3_0627",
+    "prompt": "a few coins. one coin line. several platforms."
+  },
+  {
+    "id": "m3_0628",
+    "prompt": "full ceiling. a few enemies. two platforms. two pipes."
+  },
+  {
+    "id": "m3_0629",
+    "prompt": "one platform. one pipe."
+  },
+  {
+    "id": "m3_0630",
+    "prompt": "a few enemies. a few cannons. two descending staircases. several loose blocks."
+  },
+  {
+    "id": "m3_0631",
+    "prompt": "a few enemies. two ascending staircases. several pipes. two rectangular block clusters. two loose blocks."
+  },
+  {
+    "id": "m3_0632",
+    "prompt": "one enemy. a few coins. two coin lines."
+  },
+  {
+    "id": "m3_0633",
+    "prompt": "one enemy. two question blocks. one coin line. several platforms."
+  },
+  {
+    "id": "m3_0634",
+    "prompt": "several enemies. two loose blocks."
+  },
+  {
+    "id": "m3_0635",
+    "prompt": "ceiling with one gap. one enemy. a few upside down pipes. a few towers. two loose blocks."
+  },
+  {
+    "id": "m3_0636",
+    "prompt": "several enemies. a few cannons. a few irregular block clusters. two loose blocks."
+  },
+  {
+    "id": "m3_0637",
+    "prompt": "two enemies. a few question blocks. a few cannons. one pipe. a few towers."
+  },
+  {
+    "id": "m3_0638",
+    "prompt": "two enemies. many question blocks. one cannon. one ascending staircase. one pipe."
+  },
+  {
+    "id": "m3_0639",
+    "prompt": "a few enemies. one upside down pipe. two irregular block clusters."
+  },
+  {
+    "id": "m3_0640",
+    "prompt": "a few enemies. one cannon. two platforms. two ascending staircases. two loose blocks."
+  },
+  {
+    "id": "m3_0641",
+    "prompt": "one enemy. two ascending staircases. several pipes. two rectangular block clusters. two loose blocks."
+  },
+  {
+    "id": "m3_0642",
+    "prompt": "one platform. one ascending staircase. two loose blocks."
+  },
+  {
+    "id": "m3_0643",
+    "prompt": "ceiling with one gap. a few enemies. a few pipes. several towers."
+  },
+  {
+    "id": "m3_0644",
+    "prompt": "one enemy. two cannons. several pipes. two irregular block clusters."
+  },
+  {
+    "id": "m3_0645",
+    "prompt": "one enemy. a few question blocks. a few platforms. a few loose blocks."
+  },
+  {
+    "id": "m3_0646",
+    "prompt": "several enemies. one platform. one upside down pipe."
+  },
+  {
+    "id": "m3_0647",
+    "prompt": "several enemies. two coins. a few platforms. a few loose blocks."
+  },
+  {
+    "id": "m3_0648",
+    "prompt": "several enemies. several question blocks. two upside down pipes. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0649",
+    "prompt": "two question blocks. one platform. two loose blocks."
+  },
+  {
+    "id": "m3_0650",
+    "prompt": "one enemy. one question block. two ascending staircases. a few pipes. two towers."
+  },
+  {
+    "id": "m3_0651",
+    "prompt": "one enemy. a few platforms. two upside down pipes. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0652",
+    "prompt": "two enemies. one upside down pipe. a few towers."
+  },
+  {
+    "id": "m3_0653",
+    "prompt": "several enemies. a few coin lines. two pipes. a few irregular block clusters. several towers."
+  },
+  {
+    "id": "m3_0654",
+    "prompt": "ceiling with two gaps. a few enemies. a few question blocks. one pipe. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0655",
+    "prompt": "one enemy. a few question blocks. one descending staircase. one upside down pipe. a few rectangular block clusters."
+  },
+  {
+    "id": "m3_0656",
+    "prompt": "a few enemies. several cannons. two ascending staircases. one pipe. one loose block."
+  },
+  {
+    "id": "m3_0657",
+    "prompt": "two enemies. two coins. one coin line. one ascending staircase."
+  },
+  {
+    "id": "m3_0658",
+    "prompt": "two enemies. two cannons. two pipes. two loose blocks."
+  },
+  {
+    "id": "m3_0659",
+    "prompt": "a few enemies. several coins. one descending staircase. a few upside down pipes. one irregular block cluster. one loose block."
+  },
+  {
+    "id": "m3_0660",
+    "prompt": "one enemy. two descending staircases. a few upside down pipes."
+  },
+  {
+    "id": "m3_0661",
+    "prompt": "two question blocks. one platform. one loose block."
+  },
+  {
+    "id": "m3_0662",
+    "prompt": "one enemy. several cannons. two towers. a few loose blocks."
+  },
+  {
+    "id": "m3_0663",
+    "prompt": "one enemy. one ascending staircase. two loose blocks."
+  },
+  {
+    "id": "m3_0664",
+    "prompt": "one enemy. many coins. several loose blocks."
+  },
+  {
+    "id": "m3_0665",
+    "prompt": "a few enemies. one descending staircase. a few pipes."
+  },
+  {
+    "id": "m3_0666",
+    "prompt": "two enemies. several question blocks. several coins. a few platforms."
+  },
+  {
+    "id": "m3_0667",
+    "prompt": "two enemies. two cannons. several coins. two descending staircases. one irregular block cluster. one loose block."
+  },
+  {
+    "id": "m3_0668",
+    "prompt": "one enemy. one upside down pipe. two pipes. a few towers."
+  },
+  {
+    "id": "m3_0669",
+    "prompt": "full ceiling. two enemies. one tower."
+  },
+  {
+    "id": "m3_0670",
+    "prompt": "one enemy. two question blocks. two platforms. one upside down pipe. a few rectangular block clusters."
+  },
+  {
+    "id": "m3_0671",
+    "prompt": "two enemies. one upside down pipe. one pipe. two loose blocks."
+  },
+  {
+    "id": "m3_0672",
+    "prompt": "several enemies. several question blocks. two coins."
+  },
+  {
+    "id": "m3_0673",
+    "prompt": "two enemies. a few question blocks. one platform. two loose blocks."
+  },
+  {
+    "id": "m3_0674",
+    "prompt": "two enemies. one question block."
+  },
+  {
+    "id": "m3_0675",
+    "prompt": "several enemies. many question blocks. two ascending staircases. a few pipes. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0676",
+    "prompt": "full ceiling. several enemies. two platforms. a few upside down pipes. one loose block."
+  },
+  {
+    "id": "m3_0677",
+    "prompt": "a few enemies. a few cannons. two irregular block clusters. a few loose blocks."
+  },
+  {
+    "id": "m3_0678",
+    "prompt": "full ceiling. two enemies. several coins. one coin line. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0679",
+    "prompt": "one enemy. two platforms. a few loose blocks."
+  },
+  {
+    "id": "m3_0680",
+    "prompt": "several enemies. one ascending staircase. a few pipes. one loose block."
+  },
+  {
+    "id": "m3_0681",
+    "prompt": "two enemies. one cannon. one upside down pipe. one irregular block cluster. a few loose blocks."
+  },
+  {
+    "id": "m3_0682",
+    "prompt": "two enemies. a few question blocks. two upside down pipes. two towers."
+  },
+  {
+    "id": "m3_0683",
+    "prompt": "two enemies. many question blocks. two ascending staircases. one descending staircase. one upside down pipe."
+  },
+  {
+    "id": "m3_0684",
+    "prompt": "several enemies. several cannons. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0685",
+    "prompt": "full ceiling. two enemies. several question blocks. one upside down pipe. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0686",
+    "prompt": "one enemy. two coin lines. one upside down pipe. two rectangular block clusters. two irregular block clusters. two loose blocks."
+  },
+  {
+    "id": "m3_0687",
+    "prompt": "two enemies. several cannons. a few coin lines. one platform. one ascending staircase. a few loose blocks."
+  },
+  {
+    "id": "m3_0688",
+    "prompt": "one enemy. several question blocks. a few coin lines. one platform."
+  },
+  {
+    "id": "m3_0689",
+    "prompt": "one enemy. two coins. one coin line. two platforms. one pipe."
+  },
+  {
+    "id": "m3_0690",
+    "prompt": "two enemies. a few coin lines. a few loose blocks."
+  },
+  {
+    "id": "m3_0691",
+    "prompt": "full ceiling. two enemies. two descending staircases. one upside down pipe. two irregular block clusters."
+  },
+  {
+    "id": "m3_0692",
+    "prompt": "a few enemies. several question blocks. several coins. one descending staircase. two pipes. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0693",
+    "prompt": "one enemy. two upside down pipes. a few irregular block clusters. two towers. several loose blocks."
+  },
+  {
+    "id": "m3_0694",
+    "prompt": "ceiling with two gaps. several enemies. two ascending staircases. two upside down pipes. one loose block."
+  },
+  {
+    "id": "m3_0695",
+    "prompt": "a few enemies. two cannons. one platform. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0696",
+    "prompt": "two enemies. many question blocks. one cannon. one descending staircase. two towers."
+  },
+  {
+    "id": "m3_0697",
+    "prompt": "two enemies. one question block. several coins."
+  },
+  {
+    "id": "m3_0698",
+    "prompt": "several enemies. two coin lines. two platforms. a few loose blocks."
+  },
+  {
+    "id": "m3_0699",
+    "prompt": "several enemies. one ascending staircase. one pipe. one loose block."
+  },
+  {
+    "id": "m3_0700",
+    "prompt": "two enemies. a few coins. a few loose blocks."
+  },
+  {
+    "id": "m3_0701",
+    "prompt": "several enemies. a few coin lines. several loose blocks."
+  },
+  {
+    "id": "m3_0702",
+    "prompt": "ceiling with one gap. two enemies. two ascending staircases. one upside down pipe."
+  },
+  {
+    "id": "m3_0703",
+    "prompt": "two enemies. several question blocks. two coins."
+  },
+  {
+    "id": "m3_0704",
+    "prompt": "ceiling with one gap. two enemies. one ascending staircase. two pipes. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0705",
+    "prompt": "one enemy. a few cannons. two ascending staircases. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0706",
+    "prompt": "one enemy. two ascending staircases. one upside down pipe."
+  },
+  {
+    "id": "m3_0707",
+    "prompt": "full ceiling. one enemy. one loose block."
+  },
+  {
+    "id": "m3_0708",
+    "prompt": "full ceiling. a few enemies. a few coins. one coin line. one platform. one ascending staircase. one pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0709",
+    "prompt": "one enemy. a few platforms. two pipes. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0710",
+    "prompt": "one enemy. a few cannons. a few rectangular block clusters."
+  },
+  {
+    "id": "m3_0711",
+    "prompt": "full ceiling. several coins. one coin line. one rectangular block cluster. a few loose blocks."
+  },
+  {
+    "id": "m3_0712",
+    "prompt": "a few enemies. a few coins. one coin line. a few platforms."
+  },
+  {
+    "id": "m3_0713",
+    "prompt": "two enemies. one cannon. one platform. one ascending staircase."
+  },
+  {
+    "id": "m3_0714",
+    "prompt": "two enemies. one question block. one platform. one ascending staircase. one pipe."
+  },
+  {
+    "id": "m3_0715",
+    "prompt": "ceiling with two gaps. a few enemies. two cannons. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0716",
+    "prompt": "one coin. two platforms. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0717",
+    "prompt": "several enemies. several coins. one loose block."
+  },
+  {
+    "id": "m3_0718",
+    "prompt": "ceiling with two gaps. two enemies. two question blocks. two descending staircases. two pipes."
+  },
+  {
+    "id": "m3_0719",
+    "prompt": "ceiling with one gap. a few enemies. several question blocks. a few platforms. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0720",
+    "prompt": "one enemy. two platforms. one ascending staircase. one pipe. one loose block."
+  },
+  {
+    "id": "m3_0721",
+    "prompt": "one enemy. several question blocks. one descending staircase. a few pipes."
+  },
+  {
+    "id": "m3_0722",
+    "prompt": "a few enemies. several coins. two coin lines. one platform. one upside down pipe. one pipe."
+  },
+  {
+    "id": "m3_0723",
+    "prompt": "several enemies. two upside down pipes. one pipe. two rectangular block clusters. one loose block."
+  },
+  {
+    "id": "m3_0724",
+    "prompt": "two enemies. one cannon. several platforms. several loose blocks."
+  },
+  {
+    "id": "m3_0725",
+    "prompt": "one enemy. several question blocks. two coin lines."
+  },
+  {
+    "id": "m3_0726",
+    "prompt": "one tower. two loose blocks."
+  },
+  {
+    "id": "m3_0727",
+    "prompt": "two enemies. two cannons. two platforms. one tower."
+  },
+  {
+    "id": "m3_0728",
+    "prompt": "one enemy. a few question blocks. several coins."
+  },
+  {
+    "id": "m3_0729",
+    "prompt": "two enemies. one platform. a few pipes. two loose blocks."
+  },
+  {
+    "id": "m3_0730",
+    "prompt": "two enemies. one platform. one ascending staircase. two loose blocks."
+  },
+  {
+    "id": "m3_0731",
+    "prompt": "full ceiling. a few coins. one coin line. one platform. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0732",
+    "prompt": "several enemies. two platforms. a few pipes. two irregular block clusters."
+  },
+  {
+    "id": "m3_0733",
+    "prompt": "a few enemies. a few cannons. one ascending staircase. two irregular block clusters. a few loose blocks."
+  },
+  {
+    "id": "m3_0734",
+    "prompt": "a few enemies. many coins. two coin lines. one platform. one pipe."
+  },
+  {
+    "id": "m3_0735",
+    "prompt": "two enemies. one upside down pipe. a few rectangular block clusters. one irregular block cluster. a few loose blocks."
+  },
+  {
+    "id": "m3_0736",
+    "prompt": "one question block. a few platforms."
+  },
+  {
+    "id": "m3_0737",
+    "prompt": "ceiling with two gaps. one enemy. one ascending staircase. one upside down pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0738",
+    "prompt": "several enemies. one cannon. one ascending staircase. several loose blocks."
+  },
+  {
+    "id": "m3_0739",
+    "prompt": "one platform. one descending staircase. one pipe."
+  },
+  {
+    "id": "m3_0740",
+    "prompt": "several enemies. one coin. one platform. a few pipes. a few towers."
+  },
+  {
+    "id": "m3_0741",
+    "prompt": "two enemies. one platform. one loose block."
+  },
+  {
+    "id": "m3_0742",
+    "prompt": "two enemies. a few platforms. one ascending staircase."
+  },
+  {
+    "id": "m3_0743",
+    "prompt": "ceiling with one gap. several enemies. several pipes. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0744",
+    "prompt": "several enemies. a few question blocks. one pipe. a few rectangular block clusters."
+  },
+  {
+    "id": "m3_0745",
+    "prompt": "full ceiling. one enemy. several cannons. one descending staircase."
+  },
+  {
+    "id": "m3_0746",
+    "prompt": "one enemy. a few coins. two platforms. a few loose blocks."
+  },
+  {
+    "id": "m3_0747",
+    "prompt": "two enemies. one ascending staircase. one upside down pipe."
+  },
+  {
+    "id": "m3_0748",
+    "prompt": "two enemies. a few coin lines. two loose blocks."
+  },
+  {
+    "id": "m3_0749",
+    "prompt": "one enemy. one question block. one cannon. one irregular block cluster."
+  },
+  {
+    "id": "m3_0750",
+    "prompt": "ceiling with one gap. two enemies. one platform. one pipe. one loose block."
+  },
+  {
+    "id": "m3_0751",
+    "prompt": "two enemies. many question blocks. several coins. one upside down pipe. one irregular block cluster. one tower."
+  },
+  {
+    "id": "m3_0752",
+    "prompt": "full ceiling. several enemies. two pipes. one irregular block cluster."
+  },
+  {
+    "id": "m3_0753",
+    "prompt": "full ceiling. one enemy. one coin. one platform. one pipe. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0754",
+    "prompt": "a few enemies. one question block. several cannons. two upside down pipes. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0755",
+    "prompt": "two enemies. one upside down pipe. one pipe. one rectangular block cluster. two loose blocks."
+  },
+  {
+    "id": "m3_0756",
+    "prompt": "full ceiling. several enemies. a few cannons. two rectangular block clusters. several loose blocks."
+  },
+  {
+    "id": "m3_0757",
+    "prompt": "ceiling with one gap. a few enemies. several cannons. two ascending staircases."
+  },
+  {
+    "id": "m3_0758",
+    "prompt": "several enemies. a few cannons. one pipe. two towers."
+  },
+  {
+    "id": "m3_0759",
+    "prompt": "one enemy. one ascending staircase. one upside down pipe. a few loose blocks."
+  },
+  {
+    "id": "m3_0760",
+    "prompt": "one enemy. several question blocks. several coins."
+  },
+  {
+    "id": "m3_0761",
+    "prompt": "two enemies. many question blocks. one coin. one platform."
+  },
+  {
+    "id": "m3_0762",
+    "prompt": "several enemies. a few cannons. one rectangular block cluster. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0763",
+    "prompt": "full ceiling. a few enemies. two ascending staircases. two descending staircases. several pipes."
+  },
+  {
+    "id": "m3_0764",
+    "prompt": "a few enemies. two cannons. one coin line. a few rectangular block clusters. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0765",
+    "prompt": "a few enemies. one platform. two pipes. a few loose blocks."
+  },
+  {
+    "id": "m3_0766",
+    "prompt": "several enemies. one platform. one pipe. one loose block."
+  },
+  {
+    "id": "m3_0767",
+    "prompt": "a few enemies. one descending staircase. two pipes."
+  },
+  {
+    "id": "m3_0768",
+    "prompt": "a few enemies. several question blocks. a few platforms. one pipe."
+  },
+  {
+    "id": "m3_0769",
+    "prompt": "two enemies. several coins. several platforms. several loose blocks."
+  },
+  {
+    "id": "m3_0770",
+    "prompt": "several enemies. several question blocks. two coin lines."
+  },
+  {
+    "id": "m3_0771",
+    "prompt": "two enemies. several question blocks. one coin line. a few upside down pipes. a few rectangular block clusters. several towers."
+  },
+  {
+    "id": "m3_0772",
+    "prompt": "ceiling with one gap. two enemies. one ascending staircase. one tower."
+  },
+  {
+    "id": "m3_0773",
+    "prompt": "one enemy. two cannons. one upside down pipe. two towers. one loose block."
+  },
+  {
+    "id": "m3_0774",
+    "prompt": "two platforms. one ascending staircase. two loose blocks."
+  },
+  {
+    "id": "m3_0775",
+    "prompt": "one enemy. two platforms. two loose blocks."
+  },
+  {
+    "id": "m3_0776",
+    "prompt": "ceiling with two gaps. a few enemies. a few question blocks. two cannons. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0777",
+    "prompt": "ceiling with two gaps. several enemies. one question block. two descending staircases. two upside down pipes."
+  },
+  {
+    "id": "m3_0778",
+    "prompt": "a few enemies. one question block. a few platforms. one pipe."
+  },
+  {
+    "id": "m3_0779",
+    "prompt": "one platform. one tower. two loose blocks."
+  },
+  {
+    "id": "m3_0780",
+    "prompt": "a few enemies. many question blocks. one descending staircase. one pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0781",
+    "prompt": "a few enemies. several question blocks. a few upside down pipes. one pipe. one irregular block cluster."
+  },
+  {
+    "id": "m3_0782",
+    "prompt": "two enemies. two cannons. one coin. one platform. a few rectangular block clusters. one loose block."
+  },
+  {
+    "id": "m3_0783",
+    "prompt": "a few enemies. one question block. one tower."
+  },
+  {
+    "id": "m3_0784",
+    "prompt": "ceiling with one gap. several enemies. one descending staircase. two pipes."
+  },
+  {
+    "id": "m3_0785",
+    "prompt": "a few enemies. two question blocks. a few cannons. one ascending staircase. one pipe."
+  },
+  {
+    "id": "m3_0786",
+    "prompt": "two enemies. many question blocks. several platforms."
+  },
+  {
+    "id": "m3_0787",
+    "prompt": "one enemy. two platforms. one pipe."
+  },
+  {
+    "id": "m3_0788",
+    "prompt": "full ceiling. one enemy. a few cannons. two irregular block clusters."
+  },
+  {
+    "id": "m3_0789",
+    "prompt": "full ceiling. a few coins. one coin line. one platform. a few rectangular block clusters."
+  },
+  {
+    "id": "m3_0790",
+    "prompt": "full ceiling. two enemies. several cannons. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0791",
+    "prompt": "a few enemies. several question blocks. a few platforms. one descending staircase. one pipe."
+  },
+  {
+    "id": "m3_0792",
+    "prompt": "several enemies. two ascending staircases. a few upside down pipes."
+  },
+  {
+    "id": "m3_0793",
+    "prompt": "two enemies. two coin lines. several loose blocks."
+  },
+  {
+    "id": "m3_0794",
+    "prompt": "a few enemies. one pipe."
+  },
+  {
+    "id": "m3_0795",
+    "prompt": "several enemies. many question blocks. several cannons. two ascending staircases."
+  },
+  {
+    "id": "m3_0796",
+    "prompt": "two enemies. one coin line. a few pipes. two irregular block clusters. two towers."
+  },
+  {
+    "id": "m3_0797",
+    "prompt": "one enemy. one question block."
+  },
+  {
+    "id": "m3_0798",
+    "prompt": "ceiling with two gaps. two enemies. one descending staircase. several pipes."
+  },
+  {
+    "id": "m3_0799",
+    "prompt": "two enemies. two question blocks. one platform. one loose block."
+  },
+  {
+    "id": "m3_0800",
+    "prompt": "two enemies. a few upside down pipes. two towers."
+  },
+  {
+    "id": "m3_0801",
+    "prompt": "several enemies. a few cannons. one ascending staircase. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0802",
+    "prompt": "several enemies. several pipes. two towers."
+  },
+  {
+    "id": "m3_0803",
+    "prompt": "one enemy. one cannon. several pipes. a few irregular block clusters. several loose blocks."
+  },
+  {
+    "id": "m3_0804",
+    "prompt": "a few enemies. a few pipes. two irregular block clusters. several loose blocks."
+  },
+  {
+    "id": "m3_0805",
+    "prompt": "ceiling with one gap. a few enemies. two descending staircases. a few pipes. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0806",
+    "prompt": "full ceiling. two enemies. one ascending staircase. two upside down pipes. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0807",
+    "prompt": "one enemy. several cannons. a few irregular block clusters. a few towers. several loose blocks."
+  },
+  {
+    "id": "m3_0808",
+    "prompt": "one enemy. several cannons. a few pipes. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0809",
+    "prompt": "one enemy. several coins. a few loose blocks."
+  },
+  {
+    "id": "m3_0810",
+    "prompt": "one enemy. one upside down pipe. a few rectangular block clusters. a few towers."
+  },
+  {
+    "id": "m3_0811",
+    "prompt": "ceiling with one gap. one enemy. several platforms. one ascending staircase. one upside down pipe."
+  },
+  {
+    "id": "m3_0812",
+    "prompt": "a few enemies. two cannons. two platforms. a few upside down pipes. one loose block."
+  },
+  {
+    "id": "m3_0813",
+    "prompt": "a few enemies. a few question blocks. one platform. one pipe."
+  },
+  {
+    "id": "m3_0814",
+    "prompt": "several enemies. a few pipes. a few irregular block clusters. two towers. two loose blocks."
+  },
+  {
+    "id": "m3_0815",
+    "prompt": "a few enemies. two descending staircases. two pipes."
+  },
+  {
+    "id": "m3_0816",
+    "prompt": "a few enemies. two question blocks. two pipes. one loose block."
+  },
+  {
+    "id": "m3_0817",
+    "prompt": "several enemies. two cannons. a few towers."
+  },
+  {
+    "id": "m3_0818",
+    "prompt": "a few enemies. a few coins. one platform. one loose block."
+  },
+  {
+    "id": "m3_0819",
+    "prompt": "full ceiling. one enemy. one coin. one platform. one pipe. a few rectangular block clusters."
+  },
+  {
+    "id": "m3_0820",
+    "prompt": "one enemy. several platforms. one pipe. several towers."
+  },
+  {
+    "id": "m3_0821",
+    "prompt": "one enemy. many coins. one coin line. one platform. one loose block."
+  },
+  {
+    "id": "m3_0822",
+    "prompt": "one enemy. two coins. two loose blocks."
+  },
+  {
+    "id": "m3_0823",
+    "prompt": "one enemy. two question blocks. two coin lines. one pipe. one rectangular block cluster. two irregular block clusters."
+  },
+  {
+    "id": "m3_0824",
+    "prompt": "two enemies. several coins. one coin line. two platforms. one loose block."
+  },
+  {
+    "id": "m3_0825",
+    "prompt": "two enemies. many question blocks. several coins. two pipes. two rectangular block clusters. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0826",
+    "prompt": "ceiling with one gap. several enemies. two platforms. one upside down pipe."
+  },
+  {
+    "id": "m3_0827",
+    "prompt": "one enemy. one question block. one platform."
+  },
+  {
+    "id": "m3_0828",
+    "prompt": "a few enemies. one platform. two upside down pipes. a few pipes. a few loose blocks."
+  },
+  {
+    "id": "m3_0829",
+    "prompt": "full ceiling. several enemies. two ascending staircases. one descending staircase. a few upside down pipes."
+  },
+  {
+    "id": "m3_0830",
+    "prompt": "two enemies. several question blocks. one coin line."
+  },
+  {
+    "id": "m3_0831",
+    "prompt": "ceiling with two gaps. one enemy. a few platforms. one pipe."
+  },
+  {
+    "id": "m3_0832",
+    "prompt": "a few enemies. a few cannons. a few towers."
+  },
+  {
+    "id": "m3_0833",
+    "prompt": "one enemy. one upside down pipe. one irregular block cluster. several loose blocks."
+  },
+  {
+    "id": "m3_0834",
+    "prompt": "a few enemies. a few platforms. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0835",
+    "prompt": "one enemy. several question blocks. one coin. two platforms."
+  },
+  {
+    "id": "m3_0836",
+    "prompt": "a few enemies. many question blocks. several platforms. a few pipes. several towers."
+  },
+  {
+    "id": "m3_0837",
+    "prompt": "two enemies. two ascending staircases. one upside down pipe."
+  },
+  {
+    "id": "m3_0838",
+    "prompt": "two enemies. many question blocks. several cannons. several platforms. a few rectangular block clusters."
+  },
+  {
+    "id": "m3_0839",
+    "prompt": "two enemies. a few upside down pipes. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0840",
+    "prompt": "one enemy. one question block. two platforms. one pipe."
+  },
+  {
+    "id": "m3_0841",
+    "prompt": "full ceiling. one enemy. a few pipes."
+  },
+  {
+    "id": "m3_0842",
+    "prompt": "one enemy. one cannon. one rectangular block cluster. two irregular block clusters."
+  },
+  {
+    "id": "m3_0843",
+    "prompt": "two enemies. a few pipes. a few rectangular block clusters. one tower."
+  },
+  {
+    "id": "m3_0844",
+    "prompt": "several enemies. two ascending staircases. two upside down pipes. one rectangular block cluster. a few loose blocks."
+  },
+  {
+    "id": "m3_0845",
+    "prompt": "a few enemies. a few question blocks. a few platforms. one pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0846",
+    "prompt": "several enemies. two descending staircases. a few upside down pipes. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0847",
+    "prompt": "several enemies. a few cannons. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0848",
+    "prompt": "several enemies. two question blocks. a few coins."
+  },
+  {
+    "id": "m3_0849",
+    "prompt": "one enemy. two platforms. one pipe. a few loose blocks."
+  },
+  {
+    "id": "m3_0850",
+    "prompt": "one enemy. two ascending staircases. a few pipes. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0851",
+    "prompt": "two coins. a few platforms. two loose blocks."
+  },
+  {
+    "id": "m3_0852",
+    "prompt": "a few enemies. one upside down pipe. two rectangular block clusters. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0853",
+    "prompt": "one enemy. a few coins. one coin line. one platform. two towers. one loose block."
+  },
+  {
+    "id": "m3_0854",
+    "prompt": "two enemies. many question blocks. a few coin lines."
+  },
+  {
+    "id": "m3_0855",
+    "prompt": "two enemies. two cannons. one platform. one loose block."
+  },
+  {
+    "id": "m3_0856",
+    "prompt": "ceiling with two gaps. several enemies. one question block. several pipes. several towers."
+  },
+  {
+    "id": "m3_0857",
+    "prompt": "a few enemies. one question block. several coins. one ascending staircase. one descending staircase. two upside down pipes."
+  },
+  {
+    "id": "m3_0858",
+    "prompt": "a few enemies. two coins. one coin line. two pipes."
+  },
+  {
+    "id": "m3_0859",
+    "prompt": "two enemies. one cannon. several platforms. two descending staircases."
+  },
+  {
+    "id": "m3_0860",
+    "prompt": "two enemies. one coin line. a few loose blocks."
+  },
+  {
+    "id": "m3_0861",
+    "prompt": "two enemies. several cannons. two ascending staircases. two irregular block clusters."
+  },
+  {
+    "id": "m3_0862",
+    "prompt": "several enemies. many question blocks. one upside down pipe. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0863",
+    "prompt": "a few enemies. a few question blocks. two pipes. a few towers."
+  },
+  {
+    "id": "m3_0864",
+    "prompt": "a few enemies. several coins. one coin line."
+  },
+  {
+    "id": "m3_0865",
+    "prompt": "a few coins. one coin line. two loose blocks."
+  },
+  {
+    "id": "m3_0866",
+    "prompt": "one enemy. several question blocks. one ascending staircase. two pipes. a few rectangular block clusters."
+  },
+  {
+    "id": "m3_0867",
+    "prompt": "a few enemies. two coin lines. a few loose blocks."
+  },
+  {
+    "id": "m3_0868",
+    "prompt": "one enemy. several cannons. several platforms. one pipe."
+  },
+  {
+    "id": "m3_0869",
+    "prompt": "full ceiling. one enemy. one platform. two descending staircases. one pipe."
+  },
+  {
+    "id": "m3_0870",
+    "prompt": "a few enemies. two cannons. one ascending staircase."
+  },
+  {
+    "id": "m3_0871",
+    "prompt": "several enemies. one cannon. one platform. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0872",
+    "prompt": "a few enemies. several cannons. one descending staircase."
+  },
+  {
+    "id": "m3_0873",
+    "prompt": "one enemy. several question blocks. one platform. two pipes."
+  },
+  {
+    "id": "m3_0874",
+    "prompt": "two enemies. one cannon. one platform. one ascending staircase. one pipe."
+  },
+  {
+    "id": "m3_0875",
+    "prompt": "ceiling with one gap. two enemies. one question block. two cannons. a few platforms."
+  },
+  {
+    "id": "m3_0876",
+    "prompt": "a few enemies. two pipes. a few rectangular block clusters. one loose block."
+  },
+  {
+    "id": "m3_0877",
+    "prompt": "several enemies. a few coins. several loose blocks."
+  },
+  {
+    "id": "m3_0878",
+    "prompt": "several enemies. two platforms. one upside down pipe."
+  },
+  {
+    "id": "m3_0879",
+    "prompt": "two enemies. several question blocks. two descending staircases. a few upside down pipes."
+  },
+  {
+    "id": "m3_0880",
+    "prompt": "one enemy. one pipe. a few rectangular block clusters. two irregular block clusters."
+  },
+  {
+    "id": "m3_0881",
+    "prompt": "two enemies. one coin. one platform. one pipe."
+  },
+  {
+    "id": "m3_0882",
+    "prompt": "several question blocks. several platforms. a few loose blocks."
+  },
+  {
+    "id": "m3_0883",
+    "prompt": "a few enemies. a few coins. one coin line. one pipe. one loose block."
+  },
+  {
+    "id": "m3_0884",
+    "prompt": "a few enemies. several question blocks. several coins."
+  },
+  {
+    "id": "m3_0885",
+    "prompt": "one enemy. two coins. one pipe. a few irregular block clusters. several towers."
+  },
+  {
+    "id": "m3_0886",
+    "prompt": "one enemy. many coins. one upside down pipe. two rectangular block clusters. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0887",
+    "prompt": "one enemy. one cannon. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0888",
+    "prompt": "two enemies. one platform. one ascending staircase. one pipe. one loose block."
+  },
+  {
+    "id": "m3_0889",
+    "prompt": "several enemies. a few coin lines. two ascending staircases. a few pipes. a few towers. two loose blocks."
+  },
+  {
+    "id": "m3_0890",
+    "prompt": "two enemies. several coins. one coin line. two loose blocks."
+  },
+  {
+    "id": "m3_0891",
+    "prompt": "one enemy. one cannon. a few coin lines. two rectangular block clusters. two irregular block clusters."
+  },
+  {
+    "id": "m3_0892",
+    "prompt": "one enemy. a few question blocks. two platforms. one loose block."
+  },
+  {
+    "id": "m3_0893",
+    "prompt": "two enemies. a few cannons. one platform. two loose blocks."
+  },
+  {
+    "id": "m3_0894",
+    "prompt": "full ceiling. one enemy. a few cannons. one tower."
+  },
+  {
+    "id": "m3_0895",
+    "prompt": "a few enemies. two question blocks. two coin lines."
+  },
+  {
+    "id": "m3_0896",
+    "prompt": "a few enemies. two question blocks. several pipes. one rectangular block cluster. two irregular block clusters."
+  },
+  {
+    "id": "m3_0897",
+    "prompt": "one question block."
+  },
+  {
+    "id": "m3_0898",
+    "prompt": "several enemies. a few coin lines. a few platforms. two loose blocks."
+  },
+  {
+    "id": "m3_0899",
+    "prompt": "several enemies. one question block. a few cannons. two ascending staircases. a few rectangular block clusters."
+  },
+  {
+    "id": "m3_0900",
+    "prompt": "one enemy. a few coins. one coin line. two pipes."
+  },
+  {
+    "id": "m3_0901",
+    "prompt": "a few enemies. many question blocks."
+  },
+  {
+    "id": "m3_0902",
+    "prompt": "several enemies. one upside down pipe. two irregular block clusters. several towers."
+  },
+  {
+    "id": "m3_0903",
+    "prompt": "two enemies. one cannon. one ascending staircase."
+  },
+  {
+    "id": "m3_0904",
+    "prompt": "one enemy. one descending staircase. two pipes. one tower."
+  },
+  {
+    "id": "m3_0905",
+    "prompt": "full ceiling. a few enemies. one pipe. one irregular block cluster. two loose blocks."
+  },
+  {
+    "id": "m3_0906",
+    "prompt": "full ceiling. a few enemies. one question block. one platform. two pipes. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0907",
+    "prompt": "ceiling with two gaps. two enemies. a few cannons. one ascending staircase."
+  },
+  {
+    "id": "m3_0908",
+    "prompt": "two enemies. a few coin lines. one descending staircase. several pipes. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0909",
+    "prompt": "several enemies. a few question blocks. a few platforms. one descending staircase. a few upside down pipes."
+  },
+  {
+    "id": "m3_0910",
+    "prompt": "one enemy. a few cannons. two irregular block clusters. a few loose blocks."
+  },
+  {
+    "id": "m3_0911",
+    "prompt": "a few enemies. a few question blocks. a few platforms. one ascending staircase. a few pipes."
+  },
+  {
+    "id": "m3_0912",
+    "prompt": "full ceiling. two enemies. two cannons. one platform. one ascending staircase."
+  },
+  {
+    "id": "m3_0913",
+    "prompt": "two enemies. several coins. two coin lines. a few platforms."
+  },
+  {
+    "id": "m3_0914",
+    "prompt": "a few enemies. two coin lines. one loose block."
+  },
+  {
+    "id": "m3_0915",
+    "prompt": "a few enemies. many coins. one loose block."
+  },
+  {
+    "id": "m3_0916",
+    "prompt": "ceiling with two gaps. one enemy. two cannons. several towers."
+  },
+  {
+    "id": "m3_0917",
+    "prompt": "several enemies. one question block. two coin lines."
+  },
+  {
+    "id": "m3_0918",
+    "prompt": "full ceiling. several enemies. one cannon. one ascending staircase. one irregular block cluster."
+  },
+  {
+    "id": "m3_0919",
+    "prompt": "full ceiling. one enemy. many question blocks. one pipe. two irregular block clusters."
+  },
+  {
+    "id": "m3_0920",
+    "prompt": "a few enemies. several question blocks."
+  },
+  {
+    "id": "m3_0921",
+    "prompt": "one enemy. two question blocks. one coin line."
+  },
+  {
+    "id": "m3_0922",
+    "prompt": "one enemy. one ascending staircase. one pipe."
+  },
+  {
+    "id": "m3_0923",
+    "prompt": "several enemies. a few question blocks. several cannons. one ascending staircase."
+  },
+  {
+    "id": "m3_0924",
+    "prompt": "two enemies. two descending staircases. a few pipes. several loose blocks."
+  },
+  {
+    "id": "m3_0925",
+    "prompt": "ceiling with one gap. two enemies. one ascending staircase. one descending staircase. two upside down pipes."
+  },
+  {
+    "id": "m3_0926",
+    "prompt": "ceiling with one gap. a few enemies. one descending staircase. a few upside down pipes. one loose block."
+  },
+  {
+    "id": "m3_0927",
+    "prompt": "a few enemies. two pipes. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0928",
+    "prompt": "a few enemies. two coins. two platforms. two pipes. two towers. a few loose blocks."
+  },
+  {
+    "id": "m3_0929",
+    "prompt": "one enemy. a few coins. two platforms. one loose block."
+  },
+  {
+    "id": "m3_0930",
+    "prompt": "a few coins. one coin line. a few platforms. a few loose blocks."
+  },
+  {
+    "id": "m3_0931",
+    "prompt": "one enemy. one question block. a few coins."
+  },
+  {
+    "id": "m3_0932",
+    "prompt": "one platform. one irregular block cluster. one loose block."
+  },
+  {
+    "id": "m3_0933",
+    "prompt": "a few enemies. one question block. two coin lines. two platforms."
+  },
+  {
+    "id": "m3_0934",
+    "prompt": "two enemies. many question blocks."
+  },
+  {
+    "id": "m3_0935",
+    "prompt": "one enemy. a few question blocks. one pipe. a few rectangular block clusters. a few towers."
+  },
+  {
+    "id": "m3_0936",
+    "prompt": "a few enemies. two platforms. two pipes. one tower. one loose block."
+  },
+  {
+    "id": "m3_0937",
+    "prompt": "full ceiling. one enemy. two descending staircases. one upside down pipe. one loose block."
+  },
+  {
+    "id": "m3_0938",
+    "prompt": "ceiling with one gap. two enemies. many question blocks. one upside down pipe. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0939",
+    "prompt": "one enemy. several cannons. two ascending staircases."
+  },
+  {
+    "id": "m3_0940",
+    "prompt": "a few enemies. one upside down pipe. two loose blocks."
+  },
+  {
+    "id": "m3_0941",
+    "prompt": "ceiling with two gaps. one enemy. a few pipes. one tower."
+  },
+  {
+    "id": "m3_0942",
+    "prompt": "full ceiling. one enemy. one pipe. two rectangular block clusters. one tower."
+  },
+  {
+    "id": "m3_0943",
+    "prompt": "two enemies. two coins. one coin line. one platform. one ascending staircase. one pipe. one tower."
+  },
+  {
+    "id": "m3_0944",
+    "prompt": "one enemy. a few pipes. two irregular block clusters."
+  },
+  {
+    "id": "m3_0945",
+    "prompt": "two enemies. several question blocks. two cannons. one descending staircase. two towers."
+  },
+  {
+    "id": "m3_0946",
+    "prompt": "two enemies. one coin. two platforms. one ascending staircase."
+  },
+  {
+    "id": "m3_0947",
+    "prompt": "two enemies. two cannons. two pipes."
+  },
+  {
+    "id": "m3_0948",
+    "prompt": "ceiling with one gap. two enemies. two descending staircases. one upside down pipe."
+  },
+  {
+    "id": "m3_0949",
+    "prompt": "one enemy. two descending staircases. two pipes. two irregular block clusters."
+  },
+  {
+    "id": "m3_0950",
+    "prompt": "ceiling with two gaps. several enemies. one cannon. one platform."
+  },
+  {
+    "id": "m3_0951",
+    "prompt": "a few enemies. one platform. one pipe. a few rectangular block clusters. a few loose blocks."
+  },
+  {
+    "id": "m3_0952",
+    "prompt": "one enemy. many question blocks."
+  },
+  {
+    "id": "m3_0953",
+    "prompt": "one enemy. one upside down pipe. one pipe. one loose block."
+  },
+  {
+    "id": "m3_0954",
+    "prompt": "a few enemies. two ascending staircases. several pipes. two irregular block clusters."
+  },
+  {
+    "id": "m3_0955",
+    "prompt": "a few enemies. one cannon. two descending staircases. two towers. several loose blocks."
+  },
+  {
+    "id": "m3_0956",
+    "prompt": "one enemy. several cannons. one descending staircase. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0957",
+    "prompt": "one enemy. several question blocks. two platforms. one pipe."
+  },
+  {
+    "id": "m3_0958",
+    "prompt": "full ceiling. several enemies. many question blocks. a few cannons. several platforms."
+  },
+  {
+    "id": "m3_0959",
+    "prompt": "one enemy. several question blocks. two coins."
+  },
+  {
+    "id": "m3_0960",
+    "prompt": "a few enemies. two descending staircases. one pipe."
+  },
+  {
+    "id": "m3_0961",
+    "prompt": "one enemy. one descending staircase. one pipe."
+  },
+  {
+    "id": "m3_0962",
+    "prompt": "ceiling with one gap. several enemies. two ascending staircases. one upside down pipe."
+  },
+  {
+    "id": "m3_0963",
+    "prompt": "several enemies. two cannons. two descending staircases. one upside down pipe. two loose blocks."
+  },
+  {
+    "id": "m3_0964",
+    "prompt": "a few enemies. several question blocks. two descending staircases. a few pipes. two towers."
+  },
+  {
+    "id": "m3_0965",
+    "prompt": "one enemy. a few coins. one coin line. one descending staircase."
+  },
+  {
+    "id": "m3_0966",
+    "prompt": "two enemies. several question blocks. one cannon. two ascending staircases. a few rectangular block clusters."
+  },
+  {
+    "id": "m3_0967",
+    "prompt": "several enemies. several pipes. one rectangular block cluster. two towers."
+  },
+  {
+    "id": "m3_0968",
+    "prompt": "a few question blocks. one platform. two loose blocks."
+  },
+  {
+    "id": "m3_0969",
+    "prompt": "ceiling with two gaps. several enemies. one descending staircase. a few upside down pipes."
+  },
+  {
+    "id": "m3_0970",
+    "prompt": "a few enemies. a few coin lines. a few platforms. several loose blocks."
+  },
+  {
+    "id": "m3_0971",
+    "prompt": "two enemies. one question block. a few coin lines."
+  },
+  {
+    "id": "m3_0972",
+    "prompt": "ceiling with one gap. one enemy. several cannons. a few rectangular block clusters."
+  },
+  {
+    "id": "m3_0973",
+    "prompt": "several enemies. many question blocks. several cannons. two descending staircases. two rectangular block clusters."
+  },
+  {
+    "id": "m3_0974",
+    "prompt": "two enemies. one question block. one platform. one pipe."
+  },
+  {
+    "id": "m3_0975",
+    "prompt": "several coins. two coin lines. a few platforms. one rectangular block cluster."
+  },
+  {
+    "id": "m3_0976",
+    "prompt": "full ceiling. two enemies. many question blocks. one ascending staircase. a few upside down pipes."
+  },
+  {
+    "id": "m3_0977",
+    "prompt": "a few enemies. many coins. a few loose blocks."
+  },
+  {
+    "id": "m3_0978",
+    "prompt": "several enemies. many question blocks. several coins."
+  },
+  {
+    "id": "m3_0979",
+    "prompt": "ceiling with one gap. two enemies. two pipes. one rectangular block cluster. one irregular block cluster."
+  },
+  {
+    "id": "m3_0980",
+    "prompt": "a few enemies. two ascending staircases. a few pipes."
+  },
+  {
+    "id": "m3_0981",
+    "prompt": "one enemy. one platform. one pipe. two loose blocks."
+  },
+  {
+    "id": "m3_0982",
+    "prompt": "two enemies. one descending staircase. several pipes. a few loose blocks."
+  },
+  {
+    "id": "m3_0983",
+    "prompt": "several enemies. several platforms. a few upside down pipes. several loose blocks."
+  },
+  {
+    "id": "m3_0984",
+    "prompt": "two enemies. many question blocks. a few cannons. two ascending staircases."
+  },
+  {
+    "id": "m3_0985",
+    "prompt": "ceiling with two gaps. a few enemies. one ascending staircase. two descending staircases. a few upside down pipes."
+  },
+  {
+    "id": "m3_0986",
+    "prompt": "one enemy. one coin line. one descending staircase. a few pipes. one tower. several loose blocks."
+  },
+  {
+    "id": "m3_0987",
+    "prompt": "two enemies. one question block. two platforms. two ascending staircases. one upside down pipe."
+  },
+  {
+    "id": "m3_0988",
+    "prompt": "two enemies. one cannon. one descending staircase."
+  },
+  {
+    "id": "m3_0989",
+    "prompt": "two enemies. two platforms. one ascending staircase. a few loose blocks."
+  },
+  {
+    "id": "m3_0990",
+    "prompt": "one enemy. one cannon. two descending staircases. a few irregular block clusters. a few loose blocks."
+  },
+  {
+    "id": "m3_0991",
+    "prompt": "two enemies. two ascending staircases. several pipes. one irregular block cluster."
+  },
+  {
+    "id": "m3_0992",
+    "prompt": "ceiling with one gap. several enemies. a few upside down pipes. one irregular block cluster. one loose block."
+  },
+  {
+    "id": "m3_0993",
+    "prompt": "one enemy. one platform. one descending staircase. a few upside down pipes."
+  },
+  {
+    "id": "m3_0994",
+    "prompt": "one enemy. several question blocks. two platforms. a few pipes."
+  },
+  {
+    "id": "m3_0995",
+    "prompt": "a few enemies. several question blocks. one platform. one pipe."
+  },
+  {
+    "id": "m3_0996",
+    "prompt": "one enemy. one question block. one platform. one pipe. one loose block."
+  },
+  {
+    "id": "m3_0997",
+    "prompt": "ceiling with two gaps. two enemies. two ascending staircases. a few pipes. a few irregular block clusters."
+  },
+  {
+    "id": "m3_0998",
+    "prompt": "one question block. two coins. one coin line. a few platforms."
+  },
+  {
+    "id": "m3_0999",
+    "prompt": "ceiling with one gap. several enemies. many question blocks. one upside down pipe. several towers."
+  },
+  {
+    "id": "m3_1000",
+    "prompt": "one enemy. one question block. one ascending staircase. two descending staircases. a few upside down pipes."
+  }
+]

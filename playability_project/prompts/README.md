@@ -1,5 +1,13 @@
 # Prompt sets
 
+## Larger V1-based experiment
+
+`main_prompts_v3_1000.json` extends the original V1 set to 1,000 prompts for
+10,000 scenes: 500 retained plus 500 new source-derived/recombined descriptions.
+See `EXPANSION_1000.md` for the category mix, generation command, and held-out
+protection rules. This is a separate experiment; current V2 prompts and trained
+model splits remain unchanged.
+
 ## Main experiment
 
 `main_prompts.json` is the V2 set: 500 distinct descriptions, with stable IDs

@@ -1,4 +1,124 @@
-# One-scene playability pipeline
+# Playability prediction project
+
+## Tile CNN
+
+The first CNN is trained. See `CNN_BASELINE.md` and the executed `train_cnn.ipynb`.
+Using the same expanded cohort and held-out records as the MLPs, it achieved
+86.10% test accuracy, 83.41% balanced accuracy, and 0.6232 unplayable F1. It
+detects 86/108 unplayable scenes with 82 false alarms. Its recall is slightly
+lower than the MLPs, but precision and false-alarm behavior improve substantially.
+
+```powershell
+python playability_project/train_cnn.py --device cuda --output-dir playability_project/outputs/cnn_repeat
+```
+
+One predeclared CNN was trained without a CNN tuning search. The checkpoint is
+under `outputs/cnn_baseline/run/`; model settings and exact source snapshots are
+under its parent directory. The prompt predictor is also complete; see below.
+
+`REPORT_NOTES.md` records the findings and remaining experiments to carry into
+the final project report and presentation, including the expanded-cohort result.
+
+## Prompt-only probability predictor
+
+Open `train_prompt.ipynb` or read `PROMPT_BASELINE.md`. The existing Mario MLM
+encoder stays frozen; a separate 64/16 MLP learns empirical success probabilities
+from distinct prompt-generation draws. The raw datasets and fixed splits stay
+unchanged. Test log loss is 0.3844 versus a constant baseline's 0.4131, but all
+test predictions exceed 0.5, giving zero unplayable recall at that threshold.
+
+```powershell
+python playability_project/predict_prompt.py "full floor. one enemy. one pipe."
+python playability_project/train_prompt.py --device cuda --output-dir playability_project/outputs/prompt_repeat
+```
+
+Prediction loads the saved head and cached text encoder without generating a
+level or running A*. Training artifacts are in `outputs/prompt_baseline/`;
+the notebook loads those saved results by default. The tokenizer accepts the
+generator's caption vocabulary. Use `--encoder-path` for a local model root if
+the pinned revision is unavailable in the Hugging Face cache.
+
+## Larger-cohort MLP comparison
+
+The screened expansion has been merged into a separate training derivative and
+both frozen MLP configurations retrained. See `MLP_DATA_COMPARISON.md` and the
+executed notebook. Validation/test records remain exactly unchanged.
+
+Unique training layouts grow from 2,346 to 9,274. The smaller MLP's held-out
+accuracy improves from 66.04% to 73.40%, balanced accuracy from 67.46% to 77.14%,
+and unplayable recall from 69.44% to 82.41%. The original larger MLP also improves
+balanced accuracy but loses overall accuracy. False alarms remain substantial.
+
+```powershell
+python playability_project/prepare_expanded_training.py
+python playability_project/compare_training_size.py --device cuda
+```
+
+These commands protect existing artifacts by requiring empty output directories.
+Use the alternative paths in `MLP_DATA_COMPARISON.md` for repeat runs. The
+subsequent CNN experiment is described above; the prompt model is described below.
+
+## Larger dataset expansion
+
+The 10,000-scene run and dataset audit are complete. See `EXPANSION_EVALUATION.md`:
+8,242 scenes were playable, 1,758 unplayable, with 7,950 unique full grids. After
+screening, the additions could grow tile training to 9,274 distinct evaluated
+layouts while preserving the fixed held-out sets. The subsequent merge and
+retraining are documented above; row-level eligibility remains in
+`data/main_v3_evaluation/`.
+
+The separate V1-based 1,000-prompt experiment is defined in
+`prompts/main_prompts_v3_1000.json`. See `prompts/EXPANSION_1000.md` for generation
+and provenance. It retains V1's 500 prompts and adds 500 supported structural
+combinations/descriptions. Its 10,000-scene target is saved to
+`data/main_dataset_v3_10000.jsonl` using the existing builder.
+
+This raw expansion must not be added wholesale to training: 40 inherited prompts
+match held-out content, and layout/group screening excludes additional records.
+Use the audit's eligibility decisions. Existing data and splits stay fixed.
+
+## MLP tuning
+
+The controlled validation-only tuning study is complete; see `MLP_TUNING.md`.
+It compared 12 settings, checked two finalists on three seeds, and tested only
+the frozen selected primary-seed checkpoint. The 64/16 model with LR 0.0003
+improved test balanced accuracy to 67.46% and unplayable recall to 69.44%, but
+accuracy fell to 66.04% and false alarms increased. Both the original baseline
+and selected model are preserved; the notebook displays both.
+
+```powershell
+python playability_project/tune_mlp.py --device cuda --output-dir playability_project/outputs/mlp_tuning_repeat
+```
+
+## Cleaned splits and tile MLP
+
+The first MLP baseline is trained. See `MLP_BASELINE.md` for the policy, fixed
+splits, held-out metrics, and limitations. Open `train_mlp.ipynb` for an executed
+walkthrough; it loads saved results by default and does not automatically retrain.
+
+```powershell
+python playability_project/prepare_dataset.py
+python playability_project/train_mlp.py --device cuda --output-dir playability_project/outputs/mlp_repeat
+```
+
+Preparation preserves the raw V2 JSONL and quarantines eight conflicting-label
+records. Connected prompt/layout groups are assigned to fixed splits: 3,494
+train / 750 validation / 748 test scenes. Training uses 2,346 unique training
+layouts; evaluation reports both all draws and unique layouts. No prompt or
+evaluated layout crosses splits. The CNN is now trained; the prompt model is future work.
+
+The baseline test accuracy is 77.01%, balanced accuracy 63.09%, and unplayable
+recall 43.52%. Always predicting playable gets 85.56% accuracy but zero unplayable
+recall. Treat this as an initial limited baseline and tune only on validation.
+
+Additional training packages are listed in `requirements_training.txt`; use the
+same compatible PyTorch environment as the generator. Fixed-split tests run
+without PyTorch; the MLP encoding/gradient test requires the training environment:
+
+```powershell
+python -m unittest discover -s playability_project -p test_prepare_dataset.py -v
+python -m unittest discover -s playability_project -p test_mlp.py -v
+```
 
 ## Main prompt set
 
@@ -75,7 +195,8 @@ and A*, excludes model loading, and is not a separate predictor timing benchmark
 
 The builder reuses `load_pipeline()` and `generate_and_evaluate()` from
 `test_pipeline.py`; the smoke test's original command still works. It supports
-regular-caption generation only. Caption variants and training remain future work.
+regular-caption generation only. Caption variants remain future work; tile
+MLP/CNN training is implemented separately.
 
 The first CUDA pilot completed all 500 scenes: 497 playable, 3 unplayable, and
 134 unique layouts (366 duplicate records beyond first occurrences). No attempts
