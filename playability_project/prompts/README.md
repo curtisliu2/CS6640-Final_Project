@@ -49,7 +49,7 @@ separately from generated examples.
 From the outer project directory, generate 5,000 scenes using seeds 1-10:
 
 ```powershell
-python playability_project/build_dataset.py --device cuda --prompts playability_project/prompts/main_prompts.json --output playability_project/data/main_dataset_v2.jsonl
+python playability_project/scripts/build_dataset.py --device cuda --prompts playability_project/prompts/main_prompts.json --output playability_project/data/main_dataset_v2.jsonl
 ```
 
 V2 generation completed all 5,000 scenes (4,268 playable / 732 unplayable).
@@ -60,7 +60,7 @@ matching original prompts and provenance are archived as `main_prompts_v1.json`
 and `main_prompts_v1_selection.json`. To resume V1, use:
 
 ```powershell
-python playability_project/build_dataset.py --device cuda --prompts playability_project/prompts/main_prompts_v1.json --output playability_project/data/main_dataset.jsonl
+python playability_project/scripts/build_dataset.py --device cuda --prompts playability_project/prompts/main_prompts_v1.json --output playability_project/data/main_dataset.jsonl
 ```
 
 Keep V1, V2, and pilot outputs separate. Before training, group examples by prompt and
@@ -83,7 +83,7 @@ IDs represent new descriptions, not matched baseline comparisons.
 Run the revised set into a separate dataset from the outer project directory:
 
 ```powershell
-python playability_project/build_dataset.py --device cuda --prompts playability_project/prompts/pilot_prompts.json --output playability_project/data/pilot_floor_unspecified.jsonl
+python playability_project/scripts/build_dataset.py --device cuda --prompts playability_project/prompts/pilot_prompts.json --output playability_project/data/pilot_floor_unspecified.jsonl
 ```
 
 This produces up to 500 scenes using the same seeds 1-10, checkpoint, and settings
@@ -100,7 +100,7 @@ To revisit/resume the original experiment, specify both the original prompt file
 and original output:
 
 ```powershell
-python playability_project/build_dataset.py --device cuda --prompts playability_project/prompts/pilot_prompts_floor_defined.json --output playability_project/data/pilot_dataset.jsonl
+python playability_project/scripts/build_dataset.py --device cuda --prompts playability_project/prompts/pilot_prompts_floor_defined.json --output playability_project/data/pilot_dataset.jsonl
 ```
 
 Omitting a floor description leaves floor structure unspecified. It does not mean

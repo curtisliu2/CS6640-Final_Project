@@ -1,124 +1,87 @@
 # Neural Prediction of Playability in Text-to-Level Mario Levels
 
-CS 6640 semester project. Use pretrained MarioDiffusion to generate Mario scenes,
-label them with its A* agent, and train separate playability predictors.
+CS 6640 Artificial Neural Networks semester project.
 
-The V3 expansion finished 10,000 scenes. Its dataset evaluation and screened
-training-growth counts are in `playability_project/EXPANSION_EVALUATION.md`.
-The original raw data and fixed held-out splits are preserved. Expanded-data
-MLP training is complete; see `playability_project/MLP_DATA_COMPARISON.md` for
-the controlled comparison and remaining false-alarm limitations.
+**Start here: [project_review.ipynb](playability_project/project_review.ipynb).**
+This is the main reviewer notebook: project overview, data/split controls, all
+model comparisons, per-class results, confusion matrices, learning curves, and
+prompt probability evaluation. Its saved outputs can be viewed on GitHub without
+running code. It does not train models or generate scenes.
 
-The tile MLP baseline is now trained on cleaned, fixed prompt/layout-disjoint
-splits. Open `playability_project/train_mlp.ipynb` or read
-`playability_project/MLP_BASELINE.md` for results and reproduction instructions.
-The raw dataset remains unchanged. The CNN and prompt model are also trained.
-See `playability_project/PROMPT_BASELINE.md` and `train_prompt.ipynb` for the
-text-only probability predictor: it improves log loss over a constant, but
-predicts every test scene playable at threshold 0.5. See
-`playability_project/CNN_BASELINE.md` and `train_cnn.ipynb` for
-the spatial-model comparison (83.41% test balanced accuracy, 0.6232 unplayable F1).
-An additional controlled validation-only MLP tuning study is documented in
-`playability_project/MLP_TUNING.md`. It improves unplayable recall and balanced
-accuracy, with lower overall accuracy and more false alarms; both models are
-retained for comparison.
+The eight-page IEEE paper draft is also ready: [PDF preview](playability_project/paper/main.pdf),
+[Overleaf upload ZIP](playability_project/paper/overleaf_project.zip), and
+[editing instructions](playability_project/paper/README.md). It uses the same
+verified comparison results and includes references in the eight-page budget.
 
-The main prompt set is prepared in `playability_project/prompts/main_prompts.json`:
-500 distinct descriptions, 80% floor-unspecified and 20% floor-defined, excluding
-the pilot descriptions. The current V2 set increases supported enemy counts,
-cannons, blocks, pipe orientations, stairs, and clusters. V1 was stopped after
-130 saved scenes; its prompts are archived and its results preserved. V2 completed
-all 5,000 scenes: 4,268 playable / 732 unplayable and 3,356 unique layouts.
-Two layouts have inconsistent A* labels; see
-`playability_project/data/main_dataset_v2_review.md` before preparing training splits.
-Selection details and separate generation commands are in
-`playability_project/prompts/README.md`.
+## Project
+
+Pretrained MarioDiffusion generates 16x16 Mario scenes from text. Its included A*
+agent supplies binary completion labels. Separate tile MLP, tile CNN, and
+prompt-only models predict these outcomes; the diffusion model is unchanged.
+
+The comparison includes majority prediction, both original-data MLPs, their
+expanded-data counterparts, the CNN, and the prompt model on the **same 748 test
+scenes** (640 playable, 108 unplayable). Validation uses the same 750 scenes.
+
+| Model | Accuracy | Balanced accuracy | Unplayable F1 |
+| --- | ---: | ---: | ---: |
+| Always playable | 85.56% | 50.00% | 0.0000 |
+| Expanded tile MLP 64/16 | 73.40% | 77.14% | 0.4721 |
+| Tile CNN | 86.10% | 83.41% | 0.6232 |
+| Prompt encoder + MLP | 85.56% | 50.00% | 0.0000 |
+
+The expanded training cohort improved both MLPs' balanced accuracy. The CNN
+reduces false alarms substantially. The prompt model improves probability log
+loss over a constant (0.3844 vs 0.4131), but predicts every test scene playable at
+threshold 0.5. These are single-seed exploratory results, not significance claims.
+The notebook includes all seven comparison rows and the full interpretation.
+
+## Organization
 
 ```text
 Final Project/
-├── MarioDiffusion Clone/       # Upstream source and datasets; no nested .git
-├── playability_project/
-│   ├── test_pipeline.py        # Working single-scene generation + A* test
-│   ├── build_dataset.py        # Resumable 500-scene pilot dataset builder
-│   ├── prepare_dataset.py     # Quarantine conflicts and create fixed splits
-│   ├── train_mlp.py           # Tile MLP training and evaluation
-│   ├── train_mlp.ipynb        # Executed baseline walkthrough and results
-│   ├── train_cnn.py           # Spatial tile CNN using the shared trainer
-│   ├── train_cnn.ipynb        # Executed CNN walkthrough and comparison
-│   ├── example.json           # Preserved CPU smoke-test result
-│   └── README.md              # Pipeline details and evaluator caveats
-├── README.md
-└── .gitignore
+|-- README.md
+|-- MarioDiffusion Clone/         # Unchanged upstream dependency
+`-- playability_project/
+    |-- project_review.ipynb      # MAIN reviewer entry point
+    |-- results/                 # Shareable metrics, predictions, and figures
+    |-- scripts/                 # Generation, preparation, training, comparison
+    |-- tests/                   # Automated checks
+    |-- docs/                    # Detailed experiment notes and report findings
+    |-- notebooks/               # Supporting model-specific notebooks
+    |-- prompts/                 # Pilot/main/expanded prompt sets and provenance
+    |-- data/                    # Local datasets and splits (Git ignored)
+    |-- outputs/                 # Local checkpoints and full runs (Git ignored)
+    `-- requirements_training.txt
 ```
 
-The workspace directory remains named `Final Project`. Open this outer folder in
-your IDE and run commands here. Keep all new code and generated outputs under
-`playability_project/`; treat `MarioDiffusion Clone/` as an upstream dependency.
-The tile MLP and CNN are implemented. The pilot dataset builder is ready:
+## Review and rerun the comparison
+
+The notebook reads the committed `results/comparison.json` and
+`results/predictions.csv`, verifies their integrity and common held-out cohort,
+and regenerates the tables/plots. Raw data, model weights, CUDA, Java, and the
+pretrained encoder are **not required** to rerun this notebook. It uses NumPy,
+scikit-learn, Matplotlib, and a Jupyter environment.
 
 ```powershell
-python playability_project/build_dataset.py --device cuda --output playability_project/data/pilot_floor_unspecified.jsonl
+python -m pip install -r playability_project/requirements_training.txt
+python -m pip install notebook
+python -m notebook playability_project/project_review.ipynb
 ```
 
-It reads the active prompts, generates seeds 1-10 per prompt, and saves resumable JSONL
-results and an inspection summary under `playability_project/data/`. See the
-project README for output formats, failure handling, and a short trial command.
-The first CUDA pilot has completed: 500 scenes, 497 playable / 3 unplayable,
-134 unique layouts, and no failed attempts. Inspect
-`playability_project/data/pilot_report.md` before planning training; this pilot
-needs more negative and distinct examples.
-The active prompt file now contains 50 floor-unspecified descriptions for a
-separate comparison experiment (500 scenes). The original 50 prompts are saved
-as `playability_project/prompts/pilot_prompts_floor_defined.json`. See
-`playability_project/prompts/README.md` for details. The revised CUDA run is now
-complete: 356 playable / 144 unplayable, 382 unique layouts, and no failed
-attempts. See `playability_project/data/pilot_floor_unspecified_report.md` for
-the baseline comparison and timing caveat.
+Run All is safe for review: it updates only comparison figures. Full raw data and
+run artifacts are intentionally ignored by Git; a fresh clone can review results
+but cannot retrain until those artifacts are supplied or regenerated.
 
-## Run the existing pipeline
+For generation, training, tests, and the full reproduction workflow, see
+[the developer guide](playability_project/README.md). Detailed findings are in
+[report notes](playability_project/docs/REPORT_NOTES.md); the notebook is the
+single main presentation of the comparisons.
 
-Use the Python environment where you installed the upstream requirements:
+## Attribution
 
-```powershell
-python playability_project/test_pipeline.py --device cpu
-python playability_project/test_pipeline.py --device cpu --save playability_project/data/example.json
-```
-
-The checkpoint defaults to `schrum2/MarioDiffusion-MLM-regular0`. First use requires
-a Hugging Face download. Java must be on PATH. The script resolves imports, tileset,
-and evaluator JAR relative to the clone folder, without editing upstream code.
-
-The output includes a 16x16 tile layout, 13x16x16 one-hot tensor, and binary A*
-result. The evaluator uses the bottom 15 rows. A missing completion metric is an
-error, not an unplayable label. A headless Java shutdown exception can appear after
-valid completion metrics; raw evaluator output is retained.
-
-## RTX 5070 environment
-
-The upstream requirements pin PyTorch 2.6.0 with CUDA 12.6, which failed on the
-user's RTX 5070. One compatible upgrade combination is:
-
-```powershell
-python -m pip install --upgrade torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu128
-python playability_project/test_pipeline.py --device cuda
-```
-
-Do not reinstall the upstream requirements after upgrading PyTorch: their pins
-would undo the upgrade. CPU inference has been confirmed working. See the official
-[PyTorch installation combinations](https://pytorch.org/get-started/previous-versions/).
-
-## Upstream attribution
-
-MarioDiffusion source: https://github.com/schrum2/MarioDiffusion
-
-Imported main-branch commit: `561c76d4634027fa89ff8c1cfb58a24e8c089197`.
-The upstream MIT license and original documentation remain inside
-`MarioDiffusion Clone/`. Its Git metadata was removed at the user's request;
-the upstream files are ordinary files in this project repository.
-
-The outer `Final Project` directory is initialized as a Git repository on `main`.
-Its `origin` remote is `https://github.com/curtisliu2/CS6640-Final_Project.git`.
-Both the project code and vendored clone belong to this repository; there is no
-nested MarioDiffusion Git repository. Manage commits from this outer directory.
-Generated datasets, model weights, environments, and notebook execution caches
-are excluded by `.gitignore`.
+MarioDiffusion: [schrum2/MarioDiffusion](https://github.com/schrum2/MarioDiffusion),
+imported upstream commit `561c76d4634027fa89ff8c1cfb58a24e8c089197`.
+Its original documentation and MIT license remain in `MarioDiffusion Clone/`.
+No upstream source or model weights were changed for this project. New predictors
+and dataset tooling are separate under `playability_project/`.

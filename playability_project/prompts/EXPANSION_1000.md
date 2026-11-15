@@ -36,7 +36,7 @@ types later so the negative class is not dominated by trivial missing ground.
 Run from the outer project directory:
 
 ```powershell
-python playability_project/build_dataset.py --device cuda --prompts playability_project/prompts/main_prompts_v3_1000.json --seeds-per-prompt 10 --output playability_project/data/main_dataset_v3_10000.jsonl
+python playability_project/scripts/build_dataset.py --device cuda --prompts playability_project/prompts/main_prompts_v3_1000.json --seeds-per-prompt 10 --output playability_project/data/main_dataset_v3_10000.jsonl
 ```
 
 This reuses the existing generation/A* code, loading the same pretrained regular
