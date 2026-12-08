@@ -1,3 +1,5 @@
+> Historical experiment record. Current prompt threshold is 0.836 and matching predictor timings are complete; see [CURRENT_RESULTS.md](CURRENT_RESULTS.md). The original training results below are retained for provenance.
+
 # Controlled MLP tuning
 
 The original baseline, raw data, and fixed grouped splits are preserved. The

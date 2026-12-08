@@ -4,15 +4,6 @@ __pycache__/
 .ipynb_checkpoints/
 .pytest_cache/
 
-# Local paper compiler and intermediate LaTeX files
-/playability_project/paper/.build/
-/playability_project/paper/*.aux
-/playability_project/paper/*.log
-/playability_project/paper/*.out
-/playability_project/paper/*.bbl
-/playability_project/paper/*.blg
-/playability_project/paper/*.synctex.gz
-
 # Local environments and credentials
 .venv/
 venv/
@@ -36,3 +27,9 @@ env/
 .vscode/
 .DS_Store
 Thumbs.db
+
+~$*
+
+# Local report and presentation deliverables
+/playability_project/paper/
+/playability_project/presentation/

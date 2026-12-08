@@ -3,7 +3,7 @@
 import argparse
 from pathlib import Path
 
-from train_prompt import PROJECT, encode_prompts, make_prompt_model
+from train_prompt import PROJECT, PROMPT_THRESHOLD, encode_prompts, make_prompt_model
 import torch
 
 
@@ -19,7 +19,7 @@ def predict_prompt(prompt, checkpoint, device="cpu", encoder_path=None):
     with torch.inference_mode():
         probability = float(model(features.to(device)).sigmoid().item())
     return {"prompt": prompt, "predicted_playability_probability": probability,
-            "predicted_label_at_0_5": int(probability >= 0.5)}
+            "threshold": PROMPT_THRESHOLD, "predicted_label": int(probability >= PROMPT_THRESHOLD)}
 
 
 def main():

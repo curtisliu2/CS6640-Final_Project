@@ -1,3 +1,5 @@
+> Historical experiment record. Current prompt threshold is 0.836 and matching predictor timings are complete; see [CURRENT_RESULTS.md](CURRENT_RESULTS.md). The original training results below are retained for provenance.
+
 # Tile CNN baseline
 
 The first CNN is trained using the same expanded cohort and fixed held-out sets
@@ -65,8 +67,7 @@ more meaningful improvements over that baseline.
 
 Overfitting remains (96.62% unique-training balanced accuracy versus 75.64% on
 validation). This is one architecture/seed on an already-used test set, not proof
-of universal superiority. Scores remain uncalibrated, and speed versus A* has
-not yet been measured.
+of universal superiority. Scores remain uncalibrated, and speed versus A* was not measured in this original run. A later matching benchmark is recorded in CURRENT_RESULTS.md.
 
 ## Run and inspect
 

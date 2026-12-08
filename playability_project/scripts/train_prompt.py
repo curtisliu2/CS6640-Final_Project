@@ -20,6 +20,7 @@ from sklearn.metrics import brier_score_loss, log_loss
 
 PROJECT = Path(__file__).resolve().parents[1]
 CLONE = PROJECT.parent / "MarioDiffusion Clone"
+PROMPT_THRESHOLD = 0.836
 ENCODER_ID = "schrum2/MarioDiffusion-MLM-regular0"
 ENCODER_REVISION = "21b0f3e1897322d426a3d9bacea166c06a8fddf4"
 SETTINGS = ("model_path", "steps", "guidance_scale", "caption_method", "device",
@@ -124,7 +125,7 @@ def probability_metrics(rows, scores):
             "log_loss": float(log_loss(labels, scores, labels=[0, 1])),
             "prompt_rate_mae": float(np.mean(np.abs(prompt_errors))),
             "prompt_rate_rmse": float(np.sqrt(np.mean(np.square(prompt_errors)))),
-            "distinct_texts": len(by_text), "classification": classification_metrics(labels, scores)}
+            "distinct_texts": len(by_text), "classification": classification_metrics(labels, scores, threshold=PROMPT_THRESHOLD)}
 
 
 def save_plots(history, rows, scores, directory):
@@ -153,12 +154,12 @@ def run_prompt(prepared_dir, output_dir, device="auto", seed=6640, epochs=200, p
     settings = audit_splits(splits)
     groups = {name: group_draws(rows) for name, rows in splits.items()}
     heldout_hashes = {name: content_hash(splits[name]) for name in ("validation", "test")}
-    plan = {"seed": seed, "epochs_max": epochs, "patience": patience,
+    plan = {"threshold": PROMPT_THRESHOLD, "seed": seed, "epochs_max": epochs, "patience": patience,
             "architecture": "Frozen Mario MLM -> non-PAD mean/L2 (128) -> Dense64/ReLU/Dropout0.2 -> Dense16/ReLU/Dropout0.2 -> 1 logit",
             "optimizer": "Adam", "learning_rate": 0.001, "weight_decay": 0.0001,
             "batch_policy": "Full batch over distinct training texts, weighted by unique draw count",
             "loss": "Unweighted BCE over unique generation draws (aggregate fractional targets)",
-            "checkpoint_policy": "Minimum validation scene log loss; no test-based tuning; threshold fixed at 0.5",
+            "checkpoint_policy": "Minimum validation scene log loss; no test-based tuning; classification threshold fixed at 0.836 by user; original baseline used 0.5",
             "encoder_id": ENCODER_ID, "encoder_revision": ENCODER_REVISION,
             "data_policy": "Collapse repeated prompt/seed/settings draws; preserve different seeds even when layouts match. Held-out scenes unchanged.",
             "generation_settings": settings, "heldout_hashes": heldout_hashes,
@@ -211,7 +212,7 @@ def run_prompt(prepared_dir, output_dir, device="auto", seed=6640, epochs=200, p
             break
     model.load_state_dict(torch.load(output_dir / "best_model.pt", map_location=device, weights_only=False)["state_dict"])
     prior = float((y * counts).sum() / counts.sum())
-    metrics = {"best_epoch": best_epoch, "stopped_epoch": epoch,
+    metrics = {"threshold": PROMPT_THRESHOLD, "best_epoch": best_epoch, "stopped_epoch": epoch,
                "trainable_parameters": sum(p.numel() for p in model.parameters()),
                "training_playable_prior": prior, "device": str(device),
                "versions": {"torch": torch.__version__, "numpy": np.__version__},
@@ -223,7 +224,7 @@ def run_prompt(prepared_dir, output_dir, device="auto", seed=6640, epochs=200, p
         scores = predict(model, inputs(rows), device)
         metrics[name] = {"prompt_model": probability_metrics(rows, scores),
                          "training_prior_baseline": probability_metrics(rows, np.full(len(rows), prior))}
-        write_predictions(output_dir / f"{name}_predictions.csv", rows, scores)
+        write_predictions(output_dir / f"{name}_predictions.csv", rows, scores, threshold=PROMPT_THRESHOLD)
         with (output_dir / f"{name}_prompt_predictions.csv").open("w", newline="", encoding="utf-8") as handle:
             writer = csv.DictWriter(handle, fieldnames=["prompt", "draws", "observed_playable_rate", "predicted_probability"])
             writer.writeheader()

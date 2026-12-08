@@ -1,0 +1,228 @@
+{
+  "repository": "C:\\CS6640\\Final Project",
+  "policy": "Reversible organization only; no removals or changes to raw data, outputs, checkpoints, source dependency, scores, or model settings.",
+  "moves": [
+    {
+      "source": "playability_project/paper/figures/confusion_comparison.pdf",
+      "destination": "playability_project/paper/supporting/figures/confusion_comparison.pdf",
+      "sha256": "1fcd1af97127a1bd59714d25eaeba972184dabdbf6b47153932ac1d670fc8013",
+      "bytes": 13115
+    },
+    {
+      "source": "playability_project/paper/figures/confusion_comparison.png",
+      "destination": "playability_project/paper/supporting/figures/confusion_comparison.png",
+      "sha256": "762cdcb979496d6ec38a93e5664cc65cb1f4a843a0d66ddda9bb533551a321f7",
+      "bytes": 39145
+    },
+    {
+      "source": "playability_project/paper/figures/model_comparison.pdf",
+      "destination": "playability_project/paper/supporting/figures/model_comparison.pdf",
+      "sha256": "8880c7382488dee4b8914f6ccc555e261c6d2b7ee79d8c3df08b54552f00c34d",
+      "bytes": 12279
+    },
+    {
+      "source": "playability_project/paper/figures/model_comparison.png",
+      "destination": "playability_project/paper/supporting/figures/model_comparison.png",
+      "sha256": "836072c091447713abafb6d13ef0deb7733e39248537c04df2ee96d3abbb86a8",
+      "bytes": 27789
+    },
+    {
+      "source": "playability_project/paper/figures/probability_and_ranking.pdf",
+      "destination": "playability_project/paper/supporting/figures/probability_and_ranking.pdf",
+      "sha256": "a617200dae90fcd972d7c97b699523c91a084c86ce464ad2604bd0154f6a1725",
+      "bytes": 16197
+    },
+    {
+      "source": "playability_project/paper/figures/probability_and_ranking.png",
+      "destination": "playability_project/paper/supporting/figures/probability_and_ranking.png",
+      "sha256": "10314599b7a0a5f57cd586c3bdb0dd788ae06f10d6fc76134e18690fcfe815bb",
+      "bytes": 92526
+    },
+    {
+      "source": "playability_project/paper/figures/prompt_threshold.pdf",
+      "destination": "playability_project/paper/supporting/figures/prompt_threshold.pdf",
+      "sha256": "64c8619681b5299fe48cdcbfe53d16c1fd9e7cd60c74b6354dbeab0ebf66ffa3",
+      "bytes": 10859
+    },
+    {
+      "source": "playability_project/paper/figures/prompt_threshold.png",
+      "destination": "playability_project/paper/supporting/figures/prompt_threshold.png",
+      "sha256": "da31517d286a5c1e6aaf6feb4f5909177ac3ad8047e7b7befe8b589fd594c4bd",
+      "bytes": 19879
+    },
+    {
+      "source": "playability_project/paper/figures/runtime_comparison.pdf",
+      "destination": "playability_project/paper/supporting/figures/runtime_comparison.pdf",
+      "sha256": "8567b67156cd2a00eb17fbae45b1ad56292c881a8305c20c848ef7365de1a759",
+      "bytes": 10890
+    },
+    {
+      "source": "playability_project/paper/figures/runtime_comparison.png",
+      "destination": "playability_project/paper/supporting/figures/runtime_comparison.png",
+      "sha256": "600bc36ae16462825497e75f212a677c8ff7f7534cab8ba4f968274c989711fe",
+      "bytes": 23601
+    },
+    {
+      "source": "playability_project/paper/tables/architecture_table.tex",
+      "destination": "playability_project/paper/supporting/tables/architecture_table.tex",
+      "sha256": "6b1716c142a5c0330f6e08ec014ea36e1513072e0136d2dcf9839f55f46b1d1c",
+      "bytes": 391
+    },
+    {
+      "source": "playability_project/paper/tables/confusion_table.tex",
+      "destination": "playability_project/paper/supporting/tables/confusion_table.tex",
+      "sha256": "5e2d1791d00b0eee3743db50ae41f3e36bd714d3ab8adc5e9d396836b9627f58",
+      "bytes": 289
+    },
+    {
+      "source": "playability_project/paper/tables/probability_table.tex",
+      "destination": "playability_project/paper/supporting/tables/probability_table.tex",
+      "sha256": "e0af542f8a783e3fc7251445da966baee56c64f670e8c78529715163f452f763",
+      "bytes": 372
+    },
+    {
+      "source": "playability_project/paper/main.aux",
+      "destination": "playability_project/paper/.build/current/main.aux",
+      "sha256": "4a6360d98352a55b10718de9d5ed8f24be70f229ca00d15f19399d4eab33d4b8",
+      "bytes": 8757
+    },
+    {
+      "source": "playability_project/paper/main.bbl",
+      "destination": "playability_project/paper/.build/current/main.bbl",
+      "sha256": "092c5b4cc74fbff23e8632ff2d6196ee033247f0ce09aa5a36833a05f862eeac",
+      "bytes": 4022
+    },
+    {
+      "source": "playability_project/paper/main.blg",
+      "destination": "playability_project/paper/.build/current/main.blg",
+      "sha256": "0d78a60abc96272e29fc0afda82e8681d243d9ddf183989ae112163835c94c7b",
+      "bytes": 379
+    },
+    {
+      "source": "playability_project/paper/main.log",
+      "destination": "playability_project/paper/.build/current/main.log",
+      "sha256": "a641c48690dbbcc834c86854c15be422c1f3ce541f1eef3e0ef5c6447095c452",
+      "bytes": 13110
+    },
+    {
+      "source": "playability_project/paper/main.out",
+      "destination": "playability_project/paper/.build/current/main.out",
+      "sha256": "a88d75688111ae64fee7d260511e2a5e474f8c1c0ff5508bfe0f299d2d2fdff6",
+      "bytes": 3104
+    },
+    {
+      "source": "playability_project/paper/conclusion_runtime_paragraph.tex",
+      "destination": "playability_project/paper/supporting/notes/conclusion_runtime_paragraph.tex",
+      "sha256": "35a514facf19c12267aeadaef7fc7b2c62f1117f29cee6096d92bbd35b845a9b",
+      "bytes": 497
+    },
+    {
+      "source": "playability_project/paper/overleaf_runtime_changes.tex",
+      "destination": "playability_project/paper/supporting/notes/overleaf_runtime_changes.tex",
+      "sha256": "3655900b060b36083804c27e117cea3449f8cc8a28d4041e71ded59bf72f4add",
+      "bytes": 103
+    },
+    {
+      "source": "playability_project/paper/overleaf_revision_notes.txt",
+      "destination": "playability_project/paper/supporting/notes/overleaf_revision_notes.txt",
+      "sha256": "6ac9b05b91935f51810dba7887ee1cdb47313ec8d03a8067c4acc79816f39cf2",
+      "bytes": 1159
+    },
+    {
+      "source": "playability_project/paper/rubric_alignment.txt",
+      "destination": "playability_project/paper/supporting/notes/rubric_alignment.txt",
+      "sha256": "e9e33730a2c5b0dbc7ad0d94b8fb69f526383229d9e2728631a8d08011bd2af6",
+      "bytes": 578
+    },
+    {
+      "source": "playability_project/paper/final_model_comparison.csv",
+      "destination": "playability_project/paper/supporting/metrics/final_model_comparison.csv",
+      "sha256": "6413a9f9984f57457d6c5091e8e1eb5eddec69909232e914b7647ce0ac0155f2",
+      "bytes": 386
+    },
+    {
+      "source": "playability_project/paper/runtime_comparison.json",
+      "destination": "playability_project/paper/supporting/metrics/runtime_comparison.json",
+      "sha256": "e5374e8113da4e8c73dcf43579555b6d98eea7e340de9ad4e5c4ff2fa491eff6",
+      "bytes": 324397
+    },
+    {
+      "source": "playability_project/paper/runtime_summary.csv",
+      "destination": "playability_project/paper/supporting/metrics/runtime_summary.csv",
+      "sha256": "0a62a5ef564a0abfb05ef08e7840af64ca6592511e211638d6f1d6e95a127380",
+      "bytes": 265
+    },
+    {
+      "source": "playability_project/paper/validation_threshold_analysis.json",
+      "destination": "playability_project/paper/supporting/metrics/validation_threshold_analysis.json",
+      "sha256": "e9f8823b553ae1b0bacd8ef4182caa8efc02096518b9e65e3a2eb91ce7910ae1",
+      "bytes": 459
+    },
+    {
+      "source": "playability_project/paper/ten_level_runtime.csv",
+      "destination": "playability_project/paper/supporting/history/ten_level_runtime.csv",
+      "sha256": "2e065bd3dcd774b68aff973fc3c64e483df09809ac29c4c8847f08176b2e70b5",
+      "bytes": 818
+    },
+    {
+      "source": "playability_project/paper/ten_level_runtime.json",
+      "destination": "playability_project/paper/supporting/history/ten_level_runtime.json",
+      "sha256": "b2cbf3e7a39ab5c386316d5a7f01ae99b3ee56e5e73b31016eba3e66e6eb84df",
+      "bytes": 157588
+    },
+    {
+      "source": "playability_project/presentation/presentation_validation.json",
+      "destination": "playability_project/presentation/supporting/presentation_validation.json",
+      "sha256": "e5d44d11ecd13c07d36b5ba9b8958f156d3c470fc06008e58f4539a642cbc8fa",
+      "bytes": 2170
+    },
+    {
+      "source": "playability_project/presentation/proposal_to_final_changes.txt",
+      "destination": "playability_project/presentation/supporting/proposal_to_final_changes.txt",
+      "sha256": "3bb65fc8a108e6255c5438db6b707a77702fbe99b386ae8f8a16abf9d4b6cc87",
+      "bytes": 1370
+    },
+    {
+      "source": "playability_project/presentation/rubric_and_proposal_map.txt",
+      "destination": "playability_project/presentation/supporting/rubric_and_proposal_map.txt",
+      "sha256": "3bb65fc8a108e6255c5438db6b707a77702fbe99b386ae8f8a16abf9d4b6cc87",
+      "bytes": 1370
+    }
+  ],
+  "protected_hashes": {
+    "playability_project\\results\\comparison.json": "ad76a84f0f8f6e1d79278912f4040d7d65ce0bdc8f87982c71449399ffcf6347",
+    "playability_project\\results\\predictions.csv": "7a617e3d195f0f746b035e6abeec44a9ef40e82507e027e57ad684635f10f11b",
+    "playability_project\\results\\runtime_comparison.json": "e5374e8113da4e8c73dcf43579555b6d98eea7e340de9ad4e5c4ff2fa491eff6",
+    "playability_project\\paper\\main.tex": "40c6d409b2f94bbb1b4b462c81ff64ea302bc158f34e1e98248fdd8cc0ea718e",
+    "playability_project\\paper\\main.pdf": "b0a9cd51f45cff152a0963f1b5b1474abb06234f70bb38c1307c34a9be875418",
+    "playability_project\\paper\\references.bib": "b816bbd01579429f1c7c63f7e2a1e5dc25b74eb297a91b1d10d6b2c83c297f1e",
+    "playability_project\\project_review.ipynb": "b3cd0b48b655ded5bea920cc36278cff5aaf25b273ed0d3213b84e5a46ff1abe"
+  },
+  "edited_files": [
+    "README.md",
+    ".gitignore",
+    "playability_project/README.md",
+    "playability_project/docs/README.md",
+    "playability_project/docs/PRESENTATION_REVIEW.md",
+    "playability_project/docs/REPOSITORY_CLEANUP.md",
+    "playability_project/paper/README.md",
+    "playability_project/paper/supporting/README.md",
+    "playability_project/presentation/README.txt",
+    "playability_project/scripts/prepare_paper_assets.py",
+    "playability_project/scripts/package_paper.py"
+  ],
+  "added_presentation": "playability_project/presentation/Final-Prediction of Playability in Text-to-Level Mario Levels.pptx",
+  "backup_directory": "playability_project/paper/.build/repository_cleanup_backup_2026-12-07",
+  "verification": {
+    "moved_files_preserved_byte_for_byte": 31,
+    "protected_files_unchanged": true,
+    "documentation_links_resolve": true,
+    "active_paper_tables_regenerate_without_changes": true,
+    "overleaf_zip_compiles": true,
+    "paper_pages": 7,
+    "content_pages": 6,
+    "data_preparation_tests_passed": 11,
+    "full_test_suite_limitation": "Five test modules could not import PyTorch in the available interpreters. Model and training code were not changed.",
+    "git_diff_check": "passed"
+  }
+}

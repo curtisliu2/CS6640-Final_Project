@@ -86,7 +86,7 @@ def predict(model, inputs, device, batch_size=256):
     return torch.cat(result).numpy()
 
 
-def write_predictions(path, rows, scores):
+def write_predictions(path, rows, scores, threshold=0.5):
     with path.open("w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=["record_id", "prompt_id", "seed", "layout_sha256", "true_label", "playable_score", "predicted_label"])
         writer.writeheader()
@@ -94,7 +94,7 @@ def write_predictions(path, rows, scores):
             writer.writerow({"record_id": record_id(row), "prompt_id": row["prompt_id"],
                              "seed": row["seed"], "layout_sha256": row["layout_sha256"],
                              "true_label": row["playable"], "playable_score": float(score),
-                             "predicted_label": int(score >= 0.5)})
+                             "predicted_label": int(score >= threshold)})
 
 
 def save_figures(history, test_metrics, directory, split_name="test", model_name="Tile MLP"):

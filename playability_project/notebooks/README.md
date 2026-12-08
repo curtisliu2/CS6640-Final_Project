@@ -1,8 +1,10 @@
-# Supporting notebooks
+# Model notebooks
 
-The single main reviewer notebook is [project_review.ipynb](../project_review.ipynb).
-The notebooks here retain the detailed MLP, CNN, and prompt experiments and saved
-outputs. They are optional reading, not separate required review entry points.
-Their default settings load saved local artifacts rather than retrain models;
-those artifacts are ignored by Git. The main notebook instead uses committed
-comparison exports and can run without those datasets or checkpoints.
+- [train_mlp.ipynb](train_mlp.ipynb): tile MLP baseline, tuning, and expansion results.
+- [train_cnn.ipynb](train_cnn.ipynb): spatial tile CNN.
+- [train_prompt.ipynb](train_prompt.ipynb): frozen text encoder and MLP prediction head.
+
+View the saved outputs directly, or use [project_review.ipynb](../project_review.ipynb)
+for the combined comparison. Running the model notebooks requires their local
+datasets and checkpoints; the combined review uses committed result exports.
+The generation descriptions are in [prompts/](../prompts/).

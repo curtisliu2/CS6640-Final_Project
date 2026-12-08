@@ -1,3 +1,5 @@
+> Historical experiment record. Current prompt threshold is 0.836 and matching predictor timings are complete; see [CURRENT_RESULTS.md](CURRENT_RESULTS.md). The original training results below are retained for provenance.
+
 # MLP comparison with the larger training cohort
 
 The subsequent CNN baseline is complete; see `CNN_BASELINE.md`. The figures

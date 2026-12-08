@@ -1,5 +1,16 @@
 # Prompt sets
 
+| Version | Prompt JSON | Descriptions |
+| --- | --- | ---: |
+| V1 | [main_prompts_v1.json](main_prompts_v1.json) | 500 |
+| **V2** | **[main_prompts.json](main_prompts.json)** | **500** |
+| V3 | [main_prompts_v3_1000.json](main_prompts_v3_1000.json) | 1,000 |
+
+**V2 is named `main_prompts.json`; it was not removed or renamed during cleanup.**
+These files contain descriptions used to generate datasets. The generated V2
+scenes remain locally at `../data/main_dataset_v2.jsonl`; generated data and
+checkpoints are Git-ignored.
+
 ## Larger V1-based experiment
 
 `main_prompts_v3_1000.json` extends the original V1 set to 1,000 prompts for

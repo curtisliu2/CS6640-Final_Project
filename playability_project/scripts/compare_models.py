@@ -16,7 +16,7 @@ RUNS = [
     ("mlp_expanded", "Tile MLP 256/64 (expanded data)", "outputs/mlp_data_comparison/original_architecture"),
     ("mlp_small_expanded", "Tile MLP 64/16 (expanded data)", "outputs/mlp_data_comparison/selected_architecture"),
     ("cnn", "Tile CNN (expanded data)", "outputs/cnn_baseline/run"),
-    ("prompt", "Prompt encoder + MLP", "outputs/prompt_baseline"),
+    ("prompt", "Prompt encoder + MLP", "outputs/prompt_threshold0836"),
 ]
 
 
@@ -25,7 +25,7 @@ def read_predictions(path):
         return list(csv.DictReader(handle))
 
 
-def validate_predictions(predictions, expected):
+def validate_predictions(predictions, expected, threshold=0.5):
     """Keep the exact scene cohort/order and reject corrupt or mismatched scores."""
     if len(predictions) != len(expected):
         raise ValueError("Prediction count differs from the fixed cohort")
@@ -36,8 +36,8 @@ def validate_predictions(predictions, expected):
         score = float(row["playable_score"])
         if not np.isfinite(score) or not 0 <= score <= 1:
             raise ValueError("Invalid prediction score")
-        if int(row["predicted_label"]) != int(score >= 0.5):
-            raise ValueError("Prediction label differs from fixed threshold 0.5")
+        if int(row["predicted_label"]) != int(score >= threshold):
+            raise ValueError(f"Prediction label differs from fixed threshold {threshold}")
 
 
 def reference_rows(rows):
@@ -45,15 +45,16 @@ def reference_rows(rows):
              "layout_sha256": r["layout_sha256"], "true_label": r["playable"]} for r in rows]
 
 
-def export_comparison(project=PROJECT):
-    original, old_manifest = load_prepared(project / "data/main_v2_prepared")
-    expanded, manifest = load_prepared(project / "data/main_v3_training_prepared")
+def export_comparison(project=PROJECT, source_project=None):
+    source_project = source_project or project
+    original, old_manifest = load_prepared(source_project / "data/main_v2_prepared")
+    expanded, manifest = load_prepared(source_project / "data/main_v3_training_prepared")
     for name in ("validation", "test"):
         if original[name] != expanded[name]:
             raise ValueError("Original and expanded held-out records differ")
     references = {name: reference_rows(expanded[name]) for name in ("validation", "test")}
-    bundle = {"schema_version": 1, "threshold": 0.5,
-              "comparison_policy": "Descriptive comparison of all predeclared saved runs. No new model/threshold selection or training.",
+    bundle = {"schema_version": 1, "threshold": 0.5, "thresholds": {"prompt": 0.836, "default": 0.5},
+              "comparison_policy": "Descriptive comparison of all predeclared saved runs. Prompt threshold 0.836 follows validation failure-F1 analysis and user approval after earlier results; tiles retain 0.50. Exploratory post-hoc decision update; no retraining or test threshold optimization.",
               "cohort": {"validation_scenes": len(original["validation"]),
                          "test_scenes": len(original["test"]),
                          "test_playable": sum(r["playable"] for r in original["test"]),
@@ -67,9 +68,12 @@ def export_comparison(project=PROJECT):
     predictions_export = []
     for model_id, name, relative in RUNS:
         run = project / relative
+        if not run.is_dir():
+            run = source_project / relative
         saved = json.loads((run / "metrics.json").read_text())
         config = saved.get("config", {})
-        result = {"id": model_id, "name": name, "run": relative,
+        threshold = 0.836 if model_id == "prompt" else 0.5
+        result = {"threshold": threshold, "id": model_id, "name": name, "run": relative,
                   "input": "Prompt text" if model_id == "prompt" else "13x16x16 tiles",
                   "parameters": saved.get("trainable_parameters", config.get("parameters")),
                   "train_units": None if model_id == "prompt" else config["train_unique_records"],
@@ -83,6 +87,11 @@ def export_comparison(project=PROJECT):
         result["history"] = json.loads(history_path.read_text())
         bundle["sources"][relative + "/history.json"] = file_hash(history_path)
         if model_id == "prompt":
+            result["decision_policy"] = saved.get("decision_policy", {})
+            analysis_path = run / "validation_threshold_analysis.json"
+            if analysis_path.exists():
+                result["threshold_selection"] = json.loads(analysis_path.read_text())
+                bundle["sources"][relative + "/validation_threshold_analysis.json"] = file_hash(analysis_path)
             plan = json.loads((run / "experiment_plan.json").read_text())
             result["train_units"] = plan["splits"]["train"]["unique_draws"]
             result["seed"] = plan["seed"]
@@ -94,11 +103,11 @@ def export_comparison(project=PROJECT):
         for split in ("validation", "test"):
             path = run / f"{split}_predictions.csv"
             rows = read_predictions(path)
-            validate_predictions(rows, references[split])
+            validate_predictions(rows, references[split], threshold)
             # Original predictors return float32. Preserve subtraction/tie behavior
             # in average precision for the negative class (1 - score).
             scores = np.asarray([float(row["playable_score"]) for row in rows], dtype=np.float32)
-            calculated = classification_metrics([int(r["true_label"]) for r in rows], scores)
+            calculated = classification_metrics([int(r["true_label"]) for r in rows], scores, threshold=threshold)
             previous = saved[split]["prompt_model"]["classification"] if model_id == "prompt" else saved[split]["scenes"]
             for key in ("accuracy", "balanced_accuracy", "macro_f1", "roc_auc_playable", "average_precision_unplayable"):
                 if not np.isclose(calculated[key], previous[key], atol=1e-10, rtol=0):
@@ -124,6 +133,10 @@ def export_comparison(project=PROJECT):
         writer = csv.DictWriter(handle, fieldnames=["model_id", "split", "record_id", "prompt_id", "seed",
                                                     "layout_sha256", "true_label", "playable_score", "predicted_label"])
         writer.writeheader(); writer.writerows(predictions_export)
+    runtime_path = directory / "runtime_comparison.json"
+    if runtime_path.exists():
+        bundle["runtime"] = json.loads(runtime_path.read_text())
+        bundle["sources"]["results/runtime_comparison.json"] = file_hash(runtime_path)
     bundle["predictions_sha256"] = file_hash(directory / "predictions.csv")
     (directory / "comparison.json").write_text(json.dumps(bundle, indent=2) + "\n", encoding="utf-8")
     print(f"Verified and exported {len(bundle['models'])} models on identical 750/748 held-out scenes to {directory}")
