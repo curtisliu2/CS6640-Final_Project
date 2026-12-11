@@ -5,3 +5,6 @@
 numpy==1.26.4
 scikit-learn==1.7.2
 matplotlib==3.10.0
+
+# Tables in the model and comparison notebooks.
+pandas==2.3.3
